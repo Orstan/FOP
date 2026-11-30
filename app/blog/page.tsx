@@ -19,6 +19,15 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = [
     {
+      title: "Штрафи для ФОП у 2026 році: за що можуть покарати",
+      description: "штрафи ФОП - детальний гайд для підприємців",
+      slug: "shtrafy-dlya-fop-u-2026-rotsi-za-shcho-mozhut-pokaraty",
+      date: "2026-11-30",
+      readTime: "3 хв",
+      category: "Податки",
+      available: true,
+    },
+    {
       title: "Як зареєструвати ПРРО Checkbox або Вчасно для ФОП",
       description: "реєстрація ПРРО - детальний гайд для підприємців",
       slug: "yak-zareyestruvaty-prro-checkbox-abo-vchasno-dlya-fop",
