@@ -71,6 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
 
   const blogPosts = [
+    'yak-fop-vyvesty-valyutu-na-osobystu-kartku-zakonni-sposoby',
     'shtrafy-dlya-fop-u-2026-rotsi-za-shcho-mozhut-pokaraty',
     'yak-zareyestruvaty-prro-checkbox-abo-vchasno-dlya-fop',
     'likvidatsiya-fop-z-borhamy-chy-mozhlyvo-i-yaki-naslidky',

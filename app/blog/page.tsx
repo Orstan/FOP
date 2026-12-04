@@ -19,6 +19,15 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = [
     {
+      title: "Як ФОП вивести валюту на особисту картку: законні способи",
+      description: "вивід валюти ФОП - детальний гайд для підприємців",
+      slug: "yak-fop-vyvesty-valyutu-na-osobystu-kartku-zakonni-sposoby",
+      date: "2026-12-04",
+      readTime: "2 хв",
+      category: "Фінанси",
+      available: true,
+    },
+    {
       title: "Штрафи для ФОП у 2026 році: за що можуть покарати",
       description: "штрафи ФОП - детальний гайд для підприємців",
       slug: "shtrafy-dlya-fop-u-2026-rotsi-za-shcho-mozhut-pokaraty",
