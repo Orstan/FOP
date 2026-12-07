@@ -71,6 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
 
   const blogPosts = [
+    'swift-perekazy-dlya-fop-valyutnyy-kontrol-2026',
     'yak-fop-vyvesty-valyutu-na-osobystu-kartku-zakonni-sposoby',
     'shtrafy-dlya-fop-u-2026-rotsi-za-shcho-mozhut-pokaraty',
     'yak-zareyestruvaty-prro-checkbox-abo-vchasno-dlya-fop',

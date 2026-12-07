@@ -19,6 +19,15 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = [
     {
+      title: "SWIFT-перекази для ФОП: валютний контроль 2026",
+      description: "SWIFT ФОП - детальний гайд для підприємців",
+      slug: "swift-perekazy-dlya-fop-valyutnyy-kontrol-2026",
+      date: "2026-12-07",
+      readTime: "3 хв",
+      category: "Міжнародний бізнес",
+      available: true,
+    },
+    {
       title: "Як ФОП вивести валюту на особисту картку: законні способи",
       description: "вивід валюти ФОП - детальний гайд для підприємців",
       slug: "yak-fop-vyvesty-valyutu-na-osobystu-kartku-zakonni-sposoby",
