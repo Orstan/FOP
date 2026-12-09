@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Франшиза для ФОП: Як відкрити бізнес за франшизою | ФОП Помічник 2026",
+  title: "Франшиза для ФОП: Як відкрити бізнес за франшизою | ФОП Помічник 2027",
   description: "Франшиза стає все більш популярним способом ведення бізнесу для фізичних осіб-підприємців (ФОП) в Україні. Вона дозволяє підприємцям отримати готову бізнес",
   keywords: [
     "франшиза ФОП",

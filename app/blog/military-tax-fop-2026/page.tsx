@@ -27,6 +27,18 @@ export default function MilitaryTaxPage() {
             <time>Оновлено: 30 квітня 2026</time><span>•</span><span>Читання: 10 хв</span>
           </div>
 
+          <div className="mb-8 p-5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 not-prose">
+            <p className="text-sm text-blue-900 dark:text-blue-200 m-0">
+              <strong>Актуально на 2027 рік:</strong> ставка ВЗ для ФОП 1–2 груп зростає до 954,60 грн/міс.
+            </p>
+            <Link
+              href="/blog/military-tax-fop-2027"
+              className="inline-flex items-center justify-center rounded-md bg-blue-600 px-3 py-2 text-xs font-semibold text-white hover:bg-blue-700 shrink-0 no-underline"
+            >
+              Військовий збір 2027 →
+            </Link>
+          </div>
+
           <div className="bg-red-50 dark:bg-red-950/30 border-l-4 border-red-500 p-6 mb-8 not-prose rounded-r-lg">
             <div className="flex items-start gap-3">
               <Shield className="h-6 w-6 text-red-600 dark:text-red-400 flex-shrink-0 mt-1" />

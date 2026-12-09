@@ -3,11 +3,11 @@ import Link from 'next/link'
 import { Calculator, FileText, ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Як вибрати групу ФОП: 1, 2 чи 3 група у 2026 році | ФОП Помічник',
+  title: 'Як вибрати групу ФОП: 1, 2 чи 3 група у 2027 році | ФОП Помічник',
   description: 'Докладний гайд по вибору групи ФОП. Порівняння 1, 2 та 3 групи: податки, ліміти доходу, види діяльності. Калькулятор для розрахунку оптимальної групи.',
   keywords: 'група ФОП, 1 група ФОП, 2 група ФОП, 3 група ФОП, вибір групи, єдиний податок',
   openGraph: {
-    title: 'Як вибрати групу ФОП: 1, 2 чи 3 група у 2026 році',
+    title: 'Як вибрати групу ФОП: 1, 2 чи 3 група у 2027 році',
     description: 'Докладний гайд по вибору групи ФОП з порівняльною таблицею та калькулятором',
     type: 'article',
     publishedTime: '2026-01-08',
@@ -29,10 +29,10 @@ export default function ChooseFopGroupPage() {
         <article className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-8 md:p-12">
           <header className="mb-8">
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4">
-              Як вибрати групу ФОП: 1, 2 чи 3 група у 2026 році
+              Як вибрати групу ФОП: 1, 2 чи 3 група у 2027 році
             </h1>
             <div className="flex items-center gap-4 text-slate-600 dark:text-slate-400 text-sm">
-              <time dateTime="2026-01-08">8 січня 2026</time>
+              <time dateTime="2026-12-09">Оновлено: 9 грудня 2026</time>
               <span>•</span>
               <span>Читання: 10 хв</span>
             </div>
@@ -58,34 +58,40 @@ export default function ChooseFopGroupPage() {
                 </thead>
                 <tbody>
                   <tr>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">Ліміт доходу</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 1 млн грн/рік</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 5 млн грн/рік</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 10 млн грн/рік</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">Ліміт доходу (2027)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 1 594 182 грн/рік</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 7 961 364 грн/рік</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 11 140 182 грн/рік</td>
                   </tr>
                   <tr>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">Ставка податку</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">10% від мінімальної зарплати (~820 грн/міс)</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">20% від мінімальної зарплати (~1,640 грн/міс)</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">3-5% від доходу</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">Єдиний податок</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 10% прожиткового мінімуму (до 369,10 грн/міс)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 20% МЗП (до 1 909,20 грн/міс)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">5% від доходу (або 3% + ПДВ)</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">Військовий збір</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">954,60 грн/міс (10% МЗП)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">954,60 грн/міс (10% МЗП)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">1% від доходу</td>
                   </tr>
                   <tr>
                     <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">ЄСВ</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">~1,760 грн/міс (22%)</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">~1,760 грн/міс (22%)</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">~1,760 грн/міс (22%)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">2 100,12 грн/міс (22%)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">2 100,12 грн/міс (22%)</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">2 100,12 грн/міс (22%)</td>
                   </tr>
                   <tr>
                     <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">Види діяльності</td>
                     <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Роздрібна торгівля на ринках, побутові послуги</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Послуги, роздрібна торгівля, ресторани</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Будь-які не заборонені</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Послуги населенню/єдинникам, торгівля, заклади харчування</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Будь-які не заборонені (вкл. ЗЕД та IT)</td>
                   </tr>
                   <tr>
                     <td className="border border-slate-300 dark:border-slate-700 px-4 py-3 font-medium">Найманці</td>
                     <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Не можна</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Не можна</td>
-                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Можна до 10 осіб</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">До 10 осіб</td>
+                    <td className="border border-slate-300 dark:border-slate-700 px-4 py-3">Необмежено</td>
                   </tr>
                 </tbody>
               </table>
@@ -211,7 +217,7 @@ export default function ChooseFopGroupPage() {
 
             <h3>Чи обов'язково платити ЄСВ для всіх груп?</h3>
             <p>
-              Так, ЄСВ обов'язковий для всіх груп ФОП. Мінімальна ставка - 22% від мінімальної зарплати (близько 1,760 грн/міс у 2026 році).
+              Так, ЄСВ обов'язковий для всіх груп ФОП (за відсутності пільг). Мінімальна ставка — 22% від мінімальної зарплати (2 100,12 грн/міс у 2027 році).
             </p>
           </div>
         </article>

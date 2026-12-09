@@ -71,6 +71,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
 
   const blogPosts = [
+    'fop-taxes-2027',
+    'fop-tax-calendar-2027',
+    'military-tax-fop-2027',
+    'fop-reporting-2027',
     'elektronnyy-pidpys-dlya-fop-yak-otrymaty-ta-vykorystovuvaty',
     'fop-na-patenti-2026-khto-mozhe-ta-yak-pereyty',
     'podatkovi-kanikuly-dlya-fop-2026-umovy-ta-perevahy',

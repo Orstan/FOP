@@ -58,6 +58,15 @@ export default function FOPTaxesArticle() {
           </p>
         </div>
 
+        <div className="mb-8 p-5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <p className="text-sm text-blue-900 dark:text-blue-200 m-0">
+            <strong>Шукаєте ставки на 2027 рік?</strong> Ми підготували оновлений гід із новими лімітами, ЄСВ 2 100,12 грн та ВЗ 954,60 грн.
+          </p>
+          <Button asChild size="sm" className="shrink-0">
+            <Link href="/blog/fop-taxes-2027">Податки ФОП 2027 →</Link>
+          </Button>
+        </div>
+
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mt-8 mb-4">Три групи ФОП: основні відмінності</h2>
           

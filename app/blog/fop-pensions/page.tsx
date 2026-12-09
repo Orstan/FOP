@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { TrendingUp, Calculator, ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Пенсія для ФОП у 2026: як формується та як збільшити | ФОП Помічник',
+  title: 'Пенсія для ФОП у 2027: як формується та як збільшити | ФОП Помічник',
   description: 'Все про пенсію ФОП: як рахується стаж, від чого залежить розмір пенсії, як збільшити майбутні виплати. Калькулятор пенсії для підприємців.',
   keywords: 'пенсія ФОП, пенсійний стаж ФОП, ЄСВ пенсія, розмір пенсії підприємця',
   openGraph: {
@@ -29,10 +29,10 @@ export default function FopPensionsPage() {
         <article className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-8 md:p-12">
           <header className="mb-8">
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4">
-              Пенсія для ФОП: як формується та як збільшити у 2026 році
+              Пенсія для ФОП: як формується та як збільшити у 2027 році
             </h1>
             <div className="flex items-center gap-4 text-slate-600 dark:text-slate-400 text-sm">
-              <time dateTime="2026-01-08">8 січня 2026</time>
+              <time dateTime="2026-12-09">Оновлено: 9 грудня 2026</time>
               <span>•</span>
               <span>Читання: 11 хв</span>
             </div>
@@ -72,12 +72,12 @@ export default function FopPensionsPage() {
               </ul>
             </div>
 
-            <h3>Мінімальний ЄСВ для ФОП у 2026:</h3>
+            <h3>Мінімальний ЄСВ для ФОП у 2027:</h3>
             <ul>
               <li><strong>Ставка:</strong> 22% від мінімальної зарплати</li>
-              <li><strong>Мінзарплата 2026:</strong> ~8,000 грн</li>
-              <li><strong>Мінімальний ЄСВ:</strong> 8,000 × 22% = 1,760 грн/міс</li>
-              <li><strong>За рік:</strong> 1,760 × 12 = 21,120 грн</li>
+              <li><strong>Мінзарплата 2027 (проєкт №16000):</strong> 9 546 грн</li>
+              <li><strong>Мінімальний ЄСВ:</strong> 9 546 × 22% = 2 100,12 грн/міс</li>
+              <li><strong>За рік:</strong> 2 100,12 × 12 = 25 201,44 грн</li>
             </ul>
 
             <h2>Як рахується пенсійний стаж ФОП?</h2>
@@ -85,7 +85,7 @@ export default function FopPensionsPage() {
               Пенсійний стаж зараховується за кожен місяць, коли ви сплатили ЄСВ:
             </p>
             <ul>
-              <li>✅ Сплатили мінімальний ЄСВ (1,760 грн) = 1 місяць стажу</li>
+              <li>✅ Сплатили мінімальний ЄСВ (2 100,12 грн) = 1 місяць стажу</li>
               <li>✅ Сплатили більше = 1 місяць стажу (розмір впливає на суму пенсії, а не на стаж)</li>
               <li>❌ Не сплатили = місяць не зараховується</li>
             </ul>
@@ -93,9 +93,8 @@ export default function FopPensionsPage() {
             <div className="bg-yellow-50 dark:bg-yellow-950 border-l-4 border-yellow-500 p-6 my-8 rounded-r-lg">
               <h3 className="text-lg font-bold text-yellow-900 dark:text-yellow-100 mt-0 mb-2">Важливо!</h3>
               <p className="text-yellow-800 dark:text-yellow-200 mb-0">
-                Для виходу на пенсію за віком у 2026 році потрібно мати <strong>мінімум 27 років стажу</strong> 
-                (з 2028 року буде 35 років). Якщо стажу недостатньо - отримаєте тільки соціальну пенсію 
-                (мінімальну виплату від держави).
+                Для виходу на пенсію за віком у 60 років у 2027 році потрібно мати <strong>мінімум 34 роки стажу</strong> 
+                (з 2028 року буде 35 років). Якщо стажу менше — вихід на пенсію можливий у 63 або 65 років.
               </p>
             </div>
 
@@ -118,11 +117,11 @@ export default function FopPensionsPage() {
               </li>
               <li>
                 <strong>Загальний стаж</strong>
-                <p>Мінімум 27 років для повної пенсії (у 2026)</p>
+                <p>Мінімум 34 роки для виходу в 60 років (у 2027)</p>
               </li>
               <li>
                 <strong>Вік виходу на пенсію</strong>
-                <p>60 років для жінок, 60 років для чоловіків (у 2026)</p>
+                <p>60 років для жінок і чоловіків за наявності 34 років стажу (у 2027)</p>
               </li>
             </ol>
 
@@ -130,10 +129,10 @@ export default function FopPensionsPage() {
             <h3>Приклад 1: Мінімальний ЄСВ весь час</h3>
             <div className="bg-slate-100 dark:bg-slate-800 p-6 rounded-lg my-6">
               <ul>
-                <li><strong>ЄСВ:</strong> 1,760 грн/міс (мінімальний)</li>
-                <li><strong>База ЄСВ:</strong> 8,000 грн/міс</li>
-                <li><strong>Стаж:</strong> 30 років</li>
-                <li><strong>Очікувана пенсія:</strong> ~4,500-5,000 грн/міс</li>
+                <li><strong>ЄСВ:</strong> 2 100,12 грн/міс (мінімальний у 2027)</li>
+                <li><strong>База ЄСВ:</strong> 9 546 грн/міс</li>
+                <li><strong>Стаж:</strong> 34 роки</li>
+                <li><strong>Очікувана пенсія:</strong> близька до мінімальної (2 878 грн прожиткового мінімуму для непрацездатних у 2027)</li>
               </ul>
               <p className="text-sm text-slate-600 dark:text-slate-400 mb-0">
                 Це приблизно прожитковий мінімум для пенсіонерів

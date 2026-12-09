@@ -6,9 +6,9 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Безкоштовні Калькулятори для ФОП - Податки, ЄСВ, Зарплата, ROI, Розмитнення 2026",
-  description: "★ 10 розумних калькуляторів для українських підприємців ★ Розрахунок податків ФОП ★ Зарплата ★ Маржа ★ Cash Flow ★ ROI ★ Break-Even ★ Розмитнення авто ★ Точні розрахунки згідно з законодавством 2026",
-  keywords: "калькулятор податків ФОП, розрахунок ЄСВ, калькулятор зарплати, маржа, ROI, break-even, cash flow, розмитнення авто, податки підприємця 2026",
+  title: "Безкоштовні Калькулятори для ФОП - Податки, ЄСВ, Зарплата, ROI, Розмитнення 2027",
+  description: "★ 10 розумних калькуляторів для українських підприємців ★ Розрахунок податків ФОП ★ Зарплата ★ Маржа ★ Cash Flow ★ ROI ★ Break-Even ★ Розмитнення авто ★ Точні розрахунки згідно з законодавством 2027",
+  keywords: "калькулятор податків ФОП 2027, розрахунок ЄСВ 2027, калькулятор зарплати, маржа, ROI, break-even, cash flow, розмитнення авто, податки підприємця 2027",
   openGraph: {
     title: "10 Калькуляторів для ФОП - Розрахунок податків, фінансів та розмитнення авто онлайн",
     description: "Безкоштовні калькулятори податків, зарплати, маржі, ROI, cash flow, розмитнення авто для українських підприємців",
@@ -162,7 +162,7 @@ export default function CalculatorsPage() {
               <p className="text-sm text-gray-600 dark:text-gray-400">Безкоштовно та без реєстрації</p>
             </div>
             <div>
-              <div className="text-3xl font-bold text-blue-600 dark:text-blue-400 mb-2">2026</div>
+              <div className="text-3xl font-bold text-blue-600 dark:text-blue-400 mb-2">2027</div>
               <p className="text-sm text-gray-600 dark:text-gray-400">Актуальні дані та ставки</p>
             </div>
             <div>

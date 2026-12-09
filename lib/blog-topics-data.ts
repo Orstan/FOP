@@ -234,7 +234,7 @@ export const blogTopicsData: BlogTopicData[] = [
   },
   {
     slug: 'benefits',
-    title: 'Переваги ФОП у 2026 році',
+    title: 'Переваги ФОП у 2027 році',
     description: 'Чому варто відкрити ФОП: переваги, можливості, підтримка держави',
     category: 'Поради',
     emoji: '✨',

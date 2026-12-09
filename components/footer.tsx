@@ -58,7 +58,7 @@ export function Footer() {
         </div>
         
         <div className="border-t border-gray-800 dark:border-gray-900 mt-6 md:mt-8 pt-6 md:pt-8 text-center text-xs md:text-sm">
-          <p>&copy; 2026 ФОП Помічник. Всі права захищені.</p>
+          <p>&copy; 2026–2027 ФОП Помічник. Всі права захищені.</p>
         </div>
       </div>
     </footer>

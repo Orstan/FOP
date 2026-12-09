@@ -39,6 +39,18 @@ export default function FopReportingPage() {
             </div>
           </header>
 
+          <div className="mb-8 p-5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <p className="text-sm text-blue-900 dark:text-blue-200 m-0">
+              <strong>Плануєте 2027 рік?</strong> Перегляньте оновлені терміни подання декларацій на 2027 рік.
+            </p>
+            <Link
+              href="/blog/fop-reporting-2027"
+              className="inline-flex items-center justify-center rounded-md bg-blue-600 px-3 py-2 text-xs font-semibold text-white hover:bg-blue-700 shrink-0 no-underline"
+            >
+              Звітність ФОП 2027 →
+            </Link>
+          </div>
+
           <div className="prose prose-lg dark:prose-invert max-w-none">
             <div className="bg-yellow-50 dark:bg-yellow-950 border-l-4 border-yellow-500 p-6 mb-8 rounded-r-lg">
               <div className="flex gap-3">

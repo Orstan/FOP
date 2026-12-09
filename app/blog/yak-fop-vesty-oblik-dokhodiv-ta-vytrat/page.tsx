@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Як ФОП вести облік доходів та витрат | ФОП Помічник 2026",
+  title: "Як ФОП вести облік доходів та витрат | ФОП Помічник 2027",
   description: "Облік доходів та витрат є важливою складовою діяльності фізичних осіб-підприємців (ФОП) в Україні. Правильний облік допомагає контролювати фінанси, уникати",
   keywords: [
     "облік ФОП",

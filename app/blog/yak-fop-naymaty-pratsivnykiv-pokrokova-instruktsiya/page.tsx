@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Як ФОП наймати працівників: Покрокова інструкція | ФОП Помічник 2026",
+  title: "Як ФОП наймати працівників: Покрокова інструкція | ФОП Помічник 2027",
   description: "Найм працівників ФОП є важливим етапом у розвитку бізнесу. Правильний підбір кадрів та оформлення трудових договорів забезпечує стабільність та ефективніст",
   keywords: [
     "найм працівників ФОП",

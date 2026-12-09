@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Електронний підпис для ФОП: Як отримати та використовувати | ФОП Помічник 2026",
+  title: "Електронний підпис для ФОП: Як отримати та використовувати | ФОП Помічник 2027",
   description: "Електронний підпис (ЕЦП) став важливим інструментом для фізичних осіб-підприємців (ФОП) в Україні. Він дозволяє не тільки спростити документообіг, а й забе",
   keywords: [
     "ЕЦП для ФОП",

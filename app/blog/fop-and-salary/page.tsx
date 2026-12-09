@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Briefcase, Calculator, ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'ФОП і найм на роботу одночасно: чи можна у 2026 році | ФОП Помічник',
+  title: 'ФОП і найм на роботу одночасно: чи можна у 2027 році | ФОП Помічник',
   description: 'Чи можна бути ФОП і працювати за трудовим договором одночасно? Податки, ЄСВ, звітність при поєднанні ФОП та зарплати. Як правильно оформити.',
   keywords: 'ФОП і робота, ФОП і зарплата одночасно, подвійний ЄСВ, ФОП працівник',
   openGraph: {
@@ -32,7 +32,7 @@ export default function FopAndSalaryPage() {
               Чи можна бути ФОП і працювати за наймом одночасно?
             </h1>
             <div className="flex items-center gap-4 text-slate-600 dark:text-slate-400 text-sm">
-              <time dateTime="2026-01-08">8 січня 2026</time>
+              <time dateTime="2026-12-09">Оновлено: 9 грудня 2026</time>
               <span>•</span>
               <span>Читання: 10 хв</span>
             </div>

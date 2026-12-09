@@ -324,7 +324,7 @@ export default function ContractGenerator() {
                   <Input
                     id="contractNumber"
                     name="contractNumber"
-                    placeholder="01/2026"
+                    placeholder="01/2027"
                     value={formData.contractNumber}
                     onChange={handleChange}
                   />

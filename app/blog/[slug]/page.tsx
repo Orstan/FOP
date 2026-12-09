@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: BlogCityPageProps): Promise<M
     };
   }
 
-  const title = `${topicData.title} у ${cityData.name} 2026 - Повний гід для підприємців | ФОП Помічник`;
+  const title = `${topicData.title} у ${cityData.name} 2027 - Повний гід для підприємців | ФОП Помічник`;
   const description = `${topicData.description} Актуальна інформація для підприємців ${cityData.name}, ${cityData.region}. Експертні поради, інструкції, приклади.`;
 
   return {
@@ -63,7 +63,7 @@ export async function generateMetadata({ params }: BlogCityPageProps): Promise<M
       `фоп ${cityData.name}`,
       `підприємець ${cityData.name}`,
       cityData.region,
-      'україна 2026',
+      'україна 2027',
     ],
     alternates: {
       canonical: `/blog/${slug}`,
@@ -75,7 +75,7 @@ export async function generateMetadata({ params }: BlogCityPageProps): Promise<M
       locale: 'uk_UA',
       url: `/blog/${slug}`,
       siteName: 'ФОП Помічник',
-      publishedTime: '2026-01-14T00:00:00Z',
+      publishedTime: '2026-12-09T00:00:00Z',
     },
     robots: {
       index: true,
@@ -121,7 +121,7 @@ export default async function BlogCityPage({ params }: BlogCityPageProps) {
       },
     },
     datePublished: '2026-01-14',
-    dateModified: '2026-01-14',
+    dateModified: '2026-12-09',
     articleSection: topicData.category,
     keywords: topicData.keywords.join(', '),
     locationCreated: {
@@ -162,7 +162,7 @@ export default async function BlogCityPage({ params }: BlogCityPageProps) {
                   </div>
                   <div className="flex items-center gap-1 text-sm text-muted-foreground">
                     <Calendar className="h-4 w-4" />
-                    <span>Січень 2026</span>
+                    <span>Грудень 2026 / Актуально на 2027</span>
                   </div>
                 </div>
 
@@ -185,7 +185,7 @@ export default async function BlogCityPage({ params }: BlogCityPageProps) {
                   <p className="lead">
                     Якщо ви підприємець у місті <strong>{cityData.name}</strong> ({cityData.region}) або плануєте 
                     відкрити тут ФОП, ця стаття допоможе вам розібратися з усіма нюансами теми 
-                    "{topicData.title.toLowerCase()}". Ми підготували актуальну інформацію на 2026 рік 
+                    "{topicData.title.toLowerCase()}". Ми підготували актуальну інформацію на 2027 рік 
                     спеціально для жителів {cityData.name}.
                   </p>
 
@@ -202,7 +202,7 @@ export default async function BlogCityPage({ params }: BlogCityPageProps) {
                       <li><strong>Населення:</strong> {cityData.population.toLocaleString('uk-UA')} осіб</li>
                       <li><strong>Тема:</strong> {topicData.title}</li>
                       <li><strong>Категорія:</strong> {topicData.category}</li>
-                      <li><strong>Актуальність:</strong> 2026 рік</li>
+                      <li><strong>Актуальність:</strong> 2027 рік</li>
                     </ul>
                   </div>
 
@@ -214,7 +214,7 @@ export default async function BlogCityPage({ params }: BlogCityPageProps) {
 
                   <h3>Актуальність для {cityData.name}</h3>
                   <p>
-                    У {cityData.name} станом на 2026 рік працюють тисячі підприємців, які стикаються 
+                    У {cityData.name} станом на 2027 рік працюють тисячі підприємців, які стикаються 
                     з подібними питаннями. Місцева податкова служба та бізнес-спільнота активно підтримують 
                     розвиток малого та середнього підприємництва.
                   </p>
@@ -328,7 +328,7 @@ export default async function BlogCityPage({ params }: BlogCityPageProps) {
                   <p>
                     Пам'ятайте, що законодавство постійно змінюється, тому важливо регулярно 
                     оновлювати свої знання та консультуватися з експертами. Наш сайт завжди надає 
-                    актуальну інформацію станом на 2026 рік.
+                    актуальну інформацію станом на 2027 рік.
                   </p>
                 </div>
 

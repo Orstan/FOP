@@ -9,10 +9,13 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { TAX_CONFIG, CURRENT_TAX_YEAR, type TaxYear } from "@/lib/tax-constants";
 
 export default function FOPTaxCalculator() {
+  const [taxYear, setTaxYear] = useState<TaxYear>(CURRENT_TAX_YEAR);
   const [income, setIncome] = useState<string>("");
   const [group, setGroup] = useState<string>("1");
+  const config = TAX_CONFIG[taxYear];
   const [result, setResult] = useState<{
     singleTax: number;
     esv: number;
@@ -28,7 +31,7 @@ export default function FOPTaxCalculator() {
     penaltyResult: null as number | null,
   });
 
-  const nbuRate = 0.15; // NBU discount rate (15% станом на 2026)
+  const nbuRate = config.nbuRate; // Облікова ставка НБУ (16.5% станом на кінець 2026 — початок 2027)
 
   const calculatePenalty = () => {
     const debtAmount = parseFloat(penaltyState.debt);
@@ -65,24 +68,22 @@ export default function FOPTaxCalculator() {
     let singleTax = 0;
     let esv = 0;
     let militaryTax = 0;
-    const minWage = 8647;
-    const esvRate = 0.22;
 
     switch (group) {
       case "1":
-        singleTax = minWage * 0.10; // до 10% мінзарплати (встановлює місцева рада)
-        esv = minWage * esvRate;
-        militaryTax = minWage * 0.10; // 10% від мінзарплати
+        singleTax = config.singleTaxGroup1Max; // до 10% прожиткового мінімуму для працездатних
+        esv = config.esvMin;
+        militaryTax = config.militaryTaxGroup12; // 10% від мінзарплати
         break;
       case "2":
-        singleTax = minWage * 0.20;
-        esv = minWage * esvRate;
-        militaryTax = minWage * 0.10; // 10% від мінзарплати
+        singleTax = config.singleTaxGroup2Max; // до 20% від мінзарплати
+        esv = config.esvMin;
+        militaryTax = config.militaryTaxGroup12; // 10% від мінзарплати
         break;
       case "3":
-        singleTax = incomeAmount * 0.05;
-        esv = minWage * esvRate;
-        militaryTax = incomeAmount * 0.01; // 1% від доходу
+        singleTax = incomeAmount * config.singleTaxGroup3NoVatRate;
+        esv = config.esvMin;
+        militaryTax = incomeAmount * config.militaryTaxGroup3Rate; // 1% від доходу
         break;
     }
 
@@ -102,11 +103,32 @@ export default function FOPTaxCalculator() {
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 dark:from-gray-950 dark:to-gray-900">
       <main className="container mx-auto px-4 py-12 max-w-4xl">
         <div className="mb-8">
-          <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100 mb-4">
-            Калькулятор податків ФОП
-          </h1>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
+            <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100">
+              Калькулятор податків ФОП {taxYear}
+            </h1>
+            <div className="inline-flex rounded-lg border border-gray-200 dark:border-gray-700 p-1 bg-white dark:bg-gray-900 self-start">
+              {(["2027", "2026"] as TaxYear[]).map((yr) => (
+                <button
+                  key={yr}
+                  type="button"
+                  onClick={() => {
+                    setTaxYear(yr);
+                    setResult(null);
+                  }}
+                  className={`px-4 py-1.5 rounded-md text-sm font-semibold transition-colors cursor-pointer ${
+                    taxYear === yr
+                      ? "bg-blue-600 text-white shadow-xs"
+                      : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
+                  }`}
+                >
+                  {yr} рік
+                </button>
+              ))}
+            </div>
+          </div>
           <p className="text-xl text-gray-600 dark:text-gray-300">
-            Розрахуйте Єдиний податок та ЄСВ за вашою групою оподаткування
+            Розрахуйте Єдиний податок, Військовий збір та ЄСВ за вашою групою оподаткування
           </p>
         </div>
 
@@ -129,9 +151,9 @@ export default function FOPTaxCalculator() {
                     <SelectValue placeholder="Оберіть групу" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="1">Група 1 (роздрібна торгівля, до 1 444 049 грн/рік)</SelectItem>
-                    <SelectItem value="2">Група 2 (послуги для юросіб, до 7 211 598 грн/рік)</SelectItem>
-                    <SelectItem value="3">Група 3 (послуги для всіх, до 10 091 049 грн/рік)</SelectItem>
+                    <SelectItem value="1">Група 1 (роздрібна торгівля, до {config.limits.group1.toLocaleString('uk-UA')} грн/рік)</SelectItem>
+                    <SelectItem value="2">Група 2 (послуги населенню/єдинникам, до {config.limits.group2.toLocaleString('uk-UA')} грн/рік)</SelectItem>
+                    <SelectItem value="3">Група 3 (послуги для всіх, до {config.limits.group3.toLocaleString('uk-UA')} грн/рік)</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
@@ -157,9 +179,9 @@ export default function FOPTaxCalculator() {
                 <div className="flex gap-2">
                   <Info className="h-5 w-5 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-0.5" />
                   <div className="text-sm text-blue-900 dark:text-blue-200">
-                    <p className="font-semibold mb-1">Дані актуальні на 2026 рік</p>
-                    <p>Мінімальна зарплата: 8 647 грн</p>
-                    <p>Ставка ЄСВ: 22% | Військовий збір: 10% мінзарплати (1-2 гр.) / 1% доходу (3 гр.)</p>
+                    <p className="font-semibold mb-1">Дані актуальні на {taxYear} рік</p>
+                    <p>{config.note}</p>
+                    <p className="mt-1">ЄСВ: {config.esvMin.toLocaleString('uk-UA')} грн (22%) | Військовий збір: {config.militaryTaxGroup12.toLocaleString('uk-UA')} грн (1–2 гр.) / 1% доходу (3 гр.)</p>
                   </div>
                 </div>
               </div>
@@ -221,8 +243,8 @@ export default function FOPTaxCalculator() {
                   </div>
 
                   <Button asChild variant="outline" className="w-full">
-                    <Link href="/blog/fop-taxes-2026">
-                      Детальніше про податки ФОП
+                    <Link href={taxYear === "2027" ? "/blog/fop-taxes-2027" : "/blog/fop-taxes-2026"}>
+                      Детальніше про податки ФОП {taxYear}
                     </Link>
                   </Button>
                 </div>
@@ -244,24 +266,24 @@ export default function FOPTaxCalculator() {
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="space-y-2">
-              <h4 className="font-semibold text-gray-900 dark:text-gray-100">Група 1</h4>
+              <h4 className="font-semibold text-gray-900 dark:text-gray-100">Група 1 ({taxYear})</h4>
               <p className="text-sm text-gray-600 dark:text-gray-400">
-                Роздрібна торгівля на ринках. Ліміт доходу: до 1 444 049 грн/рік. 
-                Фіксований ЄП (до 10% мінзарплати) + ЄСВ + ВЗ (10% мінзарплати).
+                Роздрібна торгівля на ринках та побутові послуги населенню. Ліміт доходу: до {config.limits.group1.toLocaleString('uk-UA')} грн/рік. 
+                Фіксований ЄП (до 10% прожиткового мінімуму — до {config.singleTaxGroup1Max.toLocaleString('uk-UA')} грн) + ЄСВ ({config.esvMin.toLocaleString('uk-UA')} грн) + ВЗ ({config.militaryTaxGroup12.toLocaleString('uk-UA')} грн).
               </p>
             </div>
             <div className="space-y-2">
-              <h4 className="font-semibold text-gray-900 dark:text-gray-100">Група 2</h4>
+              <h4 className="font-semibold text-gray-900 dark:text-gray-100">Група 2 ({taxYear})</h4>
               <p className="text-sm text-gray-600 dark:text-gray-400">
-                Надання послуг юридичним особам. Ліміт доходу: до 7 211 598 грн/рік.
-                Фіксований податок (20% мінзарплати) + ЄСВ + ВЗ (10% мінзарплати).
+                Послуги населенню та платникам єдиного податку, виробництво й продаж товарів. Ліміт доходу: до {config.limits.group2.toLocaleString('uk-UA')} грн/рік.
+                Фіксований ЄП (до 20% мінзарплати — до {config.singleTaxGroup2Max.toLocaleString('uk-UA')} грн) + ЄСВ ({config.esvMin.toLocaleString('uk-UA')} грн) + ВЗ ({config.militaryTaxGroup12.toLocaleString('uk-UA')} грн).
               </p>
             </div>
             <div className="space-y-2">
-              <h4 className="font-semibold text-gray-900 dark:text-gray-100">Група 3</h4>
+              <h4 className="font-semibold text-gray-900 dark:text-gray-100">Група 3 ({taxYear})</h4>
               <p className="text-sm text-gray-600 dark:text-gray-400">
-                Надання послуг будь-яким особам. Ліміт доходу: до 10 091 049 грн/рік.
-                5% від доходу + ЄСВ + ВЗ (1% від доходу). Найпопулярніша група для IT-фахівців та фрілансерів.
+                Надання послуг будь-яким особам (включно з іноземними клієнтами). Ліміт доходу: до {config.limits.group3.toLocaleString('uk-UA')} грн/рік.
+                5% від доходу (або 3% + ПДВ) + ЄСВ ({config.esvMin.toLocaleString('uk-UA')} грн) + ВЗ (1% від доходу). Найпопулярніша група для IT-фахівців та фрілансерів.
               </p>
             </div>
           </CardContent>

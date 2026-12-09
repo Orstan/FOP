@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Як ФОП отримати субсидію від держави | ФОП Помічник 2026",
+  title: "Як ФОП отримати субсидію від держави | ФОП Помічник 2027",
   description: "Субсидії для ФОП в Україні є важливим інструментом державної підтримки бізнесу. Вони допомагають підприємцям покривати витрати та розвивати свої справи, ос",
   keywords: [
     "субсидії для ФОП",

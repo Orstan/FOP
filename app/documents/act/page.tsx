@@ -249,7 +249,7 @@ export default function ActGenerator() {
                     <Input
                       id="contractNumber"
                       name="contractNumber"
-                      placeholder="01/2026"
+                      placeholder="01/2027"
                       value={formData.contractNumber}
                       onChange={handleChange}
                     />
@@ -327,7 +327,7 @@ export default function ActGenerator() {
                   <Textarea
                     id="serviceDescription"
                     name="serviceDescription"
-                    placeholder="Наприклад: Розробка веб-сайту згідно технічного завдання від 01.01.2026"
+                    placeholder="Наприклад: Розробка веб-сайту згідно технічного завдання від 01.01.2027"
                     value={formData.serviceDescription}
                     onChange={handleChange}
                     rows={4}

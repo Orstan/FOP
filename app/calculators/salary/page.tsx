@@ -60,7 +60,8 @@ export default function SalaryCalculator() {
               </div>
               <Button onClick={calculate} className="w-full" size="lg"><Calculator className="mr-2 h-5 w-5" />Розрахувати</Button>
               <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 text-sm">
-                <p className="font-semibold mb-1">Ставки 2026:</p>
+                <p className="font-semibold mb-1">Ставки 2027 (проєкт Держбюджету №16000):</p>
+                <p>• Мінімальна зарплата: 9 546 грн (чистими на руки: 7 350,42 грн)</p>
                 <p>• ПДФО: 18%</p>
                 <p>• Військовий збір: 5%</p>
                 <p>• ЄСВ (платить роботодавець): 22%</p>

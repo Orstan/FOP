@@ -102,7 +102,7 @@ export default function Home() {
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400 mb-6">
-                    <li>• Як відкрити ФОП у 2026 році</li>
+                    <li>• Податки та ліміти ФОП у 2027 році</li>
                     <li>• Зміни в податковому законодавстві</li>
                     <li>• Робота з іноземними клієнтами</li>
                     <li>• Юридичні поради</li>

@@ -13,7 +13,7 @@ export default function VacationCalculator() {
   const [formData, setFormData] = useState({
     monthlySalary: "",
     vacationDays: "14",
-    workDays: "247",
+    workDays: "261",
   });
 
   const [result, setResult] = useState<{
@@ -122,12 +122,12 @@ export default function VacationCalculator() {
                   id="workDays"
                   name="workDays"
                   type="number"
-                  placeholder="247"
+                  placeholder="261"
                   value={formData.workDays}
                   onChange={handleChange}
                 />
                 <p className="text-xs text-gray-500 dark:text-gray-400">
-                  Для 2026 року: 247 робочих днів (без вихідних та свят)
+                  Для 2027 року: 261 робочий день (під час воєнного стану) або 250 днів (зі святами)
                 </p>
               </div>
 

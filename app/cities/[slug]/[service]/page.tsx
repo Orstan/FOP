@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: CityServicePageProps): Promis
     };
   }
 
-  const title = `${serviceData.name} для ФОП у ${city.name} - Безкоштовно онлайн 2026 | ФОП Помічник`;
+  const title = `${serviceData.name} для ФОП у ${city.name} - Безкоштовно онлайн 2027 | ФОП Помічник`;
   const description = `${serviceData.title} для підприємців у місті ${city.name}, ${city.region}. ${serviceData.description} Безкоштовні інструменти для бізнесу.`;
 
   return {
@@ -192,7 +192,7 @@ export default async function CityServicePage({ params }: CityServicePageProps) 
                 <ul className="space-y-2 mb-6">
                   <li>✅ <strong>100% безкоштовно</strong> — без реєстрації та прихованих платежів</li>
                   <li>✅ <strong>Швидко та зручно</strong> — отримайте результат за лічені хвилини</li>
-                  <li>✅ <strong>Актуальні дані</strong> — інструмент оновлюється згідно з законодавством 2026 року</li>
+                  <li>✅ <strong>Актуальні дані</strong> — інструмент оновлюється згідно з законодавством 2027 року</li>
                   <li>✅ <strong>Доступ 24/7</strong> — користуйтеся у зручний для вас час</li>
                   <li>✅ <strong>Експертна підтримка</strong> — поради та інструкції від фахівців</li>
                 </ul>

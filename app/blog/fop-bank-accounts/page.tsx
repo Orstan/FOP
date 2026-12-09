@@ -3,11 +3,11 @@ import Link from 'next/link'
 import { CreditCard, TrendingUp, ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Банківські рахунки для ФОП 2026: порівняння та вибір кращого | ФОП Помічник',
+  title: 'Банківські рахунки для ФОП 2027: порівняння та вибір кращого | ФОП Помічник',
   description: 'Огляд банків для ФОП: тарифи, комісії, можливості. Monobank, ПриватБанк, ПУМБ для підприємців. Як відкрити рахунок ФОП онлайн через Дію.',
   keywords: 'рахунок ФОП, банк для ФОП, Monobank ФОП, ПриватБанк ФОП, відкрити рахунок підприємця',
   openGraph: {
-    title: 'Кращі банки для ФОП у 2026: порівняння тарифів',
+    title: 'Кращі банки для ФОП у 2027: порівняння тарифів',
     description: 'Детальний огляд банківських рахунків для підприємців з порівняльною таблицею',
     type: 'article',
     publishedTime: '2026-01-08',
@@ -29,10 +29,10 @@ export default function FopBankAccountsPage() {
         <article className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-8 md:p-12">
           <header className="mb-8">
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4">
-              Кращі банки для ФОП у 2026 році: порівняння та вибір
+              Кращі банки для ФОП у 2027 році: порівняння та вибір
             </h1>
             <div className="flex items-center gap-4 text-slate-600 dark:text-slate-400 text-sm">
-              <time dateTime="2026-01-08">8 січня 2026</time>
+              <time dateTime="2026-12-09">Оновлено: 9 грудня 2026</time>
               <span>•</span>
               <span>Читання: 12 хв</span>
             </div>
@@ -41,7 +41,7 @@ export default function FopBankAccountsPage() {
           <div className="prose prose-lg dark:prose-invert max-w-none">
             <p className="lead">
               Вибір банківського рахунку для ФОП - важливе рішення, яке впливає на зручність роботи 
-              та розмір витрат на обслуговування. Розглянемо найпопулярніші варіанти 2026 року.
+              та розмір витрат на обслуговування. Розглянемо найпопулярніші варіанти 2027 року.
             </p>
 
             <h2>Чому ФОП потрібен окремий рахунок?</h2>
@@ -55,7 +55,7 @@ export default function FopBankAccountsPage() {
               <li>❌ Немає бізнес-функцій (масові платежі, API, тощо)</li>
             </ul>
 
-            <h2>Топ-5 банків для ФОП у 2026 році</h2>
+            <h2>Топ-5 банків для ФОП у 2027 році</h2>
 
             <h3>1. Monobank for Business</h3>
             <div className="bg-slate-100 dark:bg-slate-800 p-6 rounded-lg my-6">

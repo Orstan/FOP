@@ -97,7 +97,7 @@ export function BankComparison() {
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-4 py-2 rounded-full mb-4">
             <Sparkles className="h-4 w-4" />
-            <span className="text-sm font-medium">ТОП-3 банки для ФОП 2026 🔥</span>
+            <span className="text-sm font-medium">ТОП-3 банки для ФОП 2027 🔥</span>
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100 mb-4">
             Рейтинг банків для відкриття рахунку ФОП

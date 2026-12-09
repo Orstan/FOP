@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
     };
   }
 
-  const title = `ФОП у ${city.name} - Калькулятори, Документи та Консультації для Підприємців 2026`;
+  const title = `ФОП у ${city.name} - Калькулятори, Документи та Консультації для Підприємців 2027`;
   const description = `Безкоштовні послуги для ФОП у місті ${city.name}, ${city.region}. ⚡ Калькулятори податків ⚡ Конструктор договорів ⚡ Акти та рахунки ⚡ Експертні поради для підприємців. Населення: ${city.population.toLocaleString('uk-UA')} осіб.`;
 
   return {
@@ -295,15 +295,15 @@ export default async function CityPage({ params }: CityPageProps) {
                   <li>🔹 Транспортні послуги</li>
                 </ul>
 
-                <h3 className="text-xl font-semibold mt-8 mb-4">Податки для ФОП у {city.name} у 2026 році</h3>
+                <h3 className="text-xl font-semibold mt-8 mb-4">Податки для ФОП у {city.name} у 2027 році</h3>
                 <p className="mb-4">
                   Підприємці міста {city.name} можуть обрати одну з груп оподаткування залежно від виду діяльності 
-                  та обсягу доходів:
+                  та обсягу доходів (за показниками проєкту Держбюджету-2027 — МЗП 9 546 грн, прожитковий мінімум 3 691 грн):
                 </p>
                 <ul className="space-y-2 mb-6">
-                  <li><strong>Група 1:</strong> до 167 розмірів МЗП, ставка 10% МЗП</li>
-                  <li><strong>Група 2:</strong> до 834 розмірів МЗП, ставка 20% МЗП</li>
-                  <li><strong>Група 3:</strong> до 7 млн грн/рік, ставка 5% від доходу + ПДВ</li>
+                  <li><strong>Група 1:</strong> ліміт до 1 594 182 грн/рік (167 МЗП), ЄП до 369,10 грн + ВЗ 954,60 грн + ЄСВ 2 100,12 грн</li>
+                  <li><strong>Група 2:</strong> ліміт до 7 961 364 грн/рік (834 МЗП), ЄП до 1 909,20 грн + ВЗ 954,60 грн + ЄСВ 2 100,12 грн</li>
+                  <li><strong>Група 3:</strong> ліміт до 11 140 182 грн/рік (1167 МЗП), ЄП 5% (або 3% + ПДВ) + ВЗ 1% від доходу + ЄСВ 2 100,12 грн</li>
                 </ul>
 
                 <h3 className="text-xl font-semibold mt-8 mb-4">Як відкрити ФОП у {city.name}?</h3>

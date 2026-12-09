@@ -73,7 +73,7 @@ export default function CustomsCalculator() {
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 dark:from-gray-950 dark:to-gray-900">
       <main className="container mx-auto px-4 py-12 max-w-4xl">
         <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100 mb-4">Калькулятор розмитнення авто</h1>
-        <p className="text-xl text-gray-600 dark:text-gray-300 mb-8">Розрахуйте вартість розмитнення автомобіля в Україні 2026</p>
+        <p className="text-xl text-gray-600 dark:text-gray-300 mb-8">Розрахуйте вартість розмитнення автомобіля в Україні 2027</p>
 
         <div className="grid lg:grid-cols-2 gap-8">
           <Card className="dark:bg-gray-900">
@@ -186,7 +186,7 @@ export default function CustomsCalculator() {
               <p className="text-gray-600 dark:text-gray-400">20% від суми: вартість авто + мито + акциз</p>
             </div>
             <div className="pt-3 border-t dark:border-gray-700">
-              <p className="text-xs text-gray-500">💡 Дані актуальні на 2026 рік. Ставки можуть змінюватися.</p>
+              <p className="text-xs text-gray-500">💡 Дані актуальні на 2027 рік. Ставки можуть змінюватися.</p>
             </div>
           </CardContent>
         </Card>

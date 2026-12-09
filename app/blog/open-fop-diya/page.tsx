@@ -6,7 +6,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { ArticleStructuredData, HowToStructuredData } from "@/components/structured-data";
 
 export const metadata = {
-  title: "Як відкрити ФОП через Дію за 10 хвилин | ФОП Помічник",
+  title: "Як відкрити ФОП через Дію за 10 хвилин у 2027 році | ФОП Помічник",
   description: "Покрокова інструкція з відкриття ФОП онлайн через додаток Дія. Швидко, безкоштовно і без черг в податковій.",
   keywords: "відкрити ФОП, Дія, електронні послуги, реєстрація підприємця, онлайн реєстрація ФОП",
 };
@@ -38,7 +38,7 @@ export default function OpenFOPDiyaArticle() {
             <span className="text-sm bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-3 py-1.5 rounded-full font-medium">
               Інструкції
             </span>
-            <span className="text-sm text-gray-500 dark:text-gray-400">7 січня 2026</span>
+            <span className="text-sm text-gray-500 dark:text-gray-400">Оновлено: 9 грудня 2026</span>
             <span className="text-sm text-gray-500 dark:text-gray-400">• 5 хв читання</span>
           </div>
           
@@ -47,7 +47,7 @@ export default function OpenFOPDiyaArticle() {
           </h1>
           
           <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
-            У 2026 році відкрити ФОП можна за 10 хвилин без походів в податкову. Все онлайн через додаток Дія. Розповідаємо покроково.
+            У 2027 році відкрити ФОП можна за 10 хвилин без походів в податкову. Все онлайн через додаток Дія. Розповідаємо покроково.
           </p>
         </div>
 

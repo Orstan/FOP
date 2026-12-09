@@ -8,9 +8,12 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { TAX_CONFIG, CURRENT_TAX_YEAR, type TaxYear } from "@/lib/tax-constants";
 
 export default function ESVCalculator() {
+  const [taxYear, setTaxYear] = useState<TaxYear>(CURRENT_TAX_YEAR);
   const [income, setIncome] = useState<string>("");
+  const config = TAX_CONFIG[taxYear];
   const [result, setResult] = useState<{
     esv: number;
     minESV: number;
@@ -25,12 +28,9 @@ export default function ESVCalculator() {
       return;
     }
 
-    const minWage = 8647;
-    const esvRate = 0.22;
-    
-    const minESV = minWage * esvRate;
-    const maxESV = 15 * minWage * esvRate;
-    const calculatedESV = incomeAmount * esvRate;
+    const minESV = config.esvMin;
+    const maxESV = config.esvMax;
+    const calculatedESV = incomeAmount * config.esvRate;
     
     let recommended = minESV;
     if (calculatedESV > minESV && calculatedESV < maxESV) {
@@ -51,11 +51,32 @@ export default function ESVCalculator() {
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 dark:from-gray-950 dark:to-gray-900">
       <main className="container mx-auto px-4 py-12 max-w-4xl">
         <div className="mb-8">
-          <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100 mb-4">
-            Калькулятор ЄСВ
-          </h1>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
+            <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100">
+              Калькулятор ЄСВ {taxYear}
+            </h1>
+            <div className="inline-flex rounded-lg border border-gray-200 dark:border-gray-700 p-1 bg-white dark:bg-gray-900 self-start">
+              {(["2027", "2026"] as TaxYear[]).map((yr) => (
+                <button
+                  key={yr}
+                  type="button"
+                  onClick={() => {
+                    setTaxYear(yr);
+                    setResult(null);
+                  }}
+                  className={`px-4 py-1.5 rounded-md text-sm font-semibold transition-colors cursor-pointer ${
+                    taxYear === yr
+                      ? "bg-blue-600 text-white shadow-xs"
+                      : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
+                  }`}
+                >
+                  {yr} рік
+                </button>
+              ))}
+            </div>
+          </div>
           <p className="text-xl text-gray-600 dark:text-gray-300">
-            Розрахунок Єдиного соціального внеску для ФОП
+            Розрахунок Єдиного соціального внеску для ФОП ({config.note})
           </p>
         </div>
 
@@ -146,10 +167,10 @@ export default function ESVCalculator() {
                   <div className="space-y-3 pt-4 border-t dark:border-gray-700">
                     <h4 className="font-semibold text-gray-900 dark:text-gray-100">Важлива інформація:</h4>
                     <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
-                      <li>• <strong>Мінімум:</strong> 1 902,34 грн (22% від мінімалки 8 647 грн)</li>
-                      <li>• <strong>Максимум:</strong> 28 535,10 грн (22% від 15 мінзарплат)</li>
-                      <li>• <strong>Термін сплати:</strong> до 20 числа наступного місяця</li>
-                      <li>• <strong>Добровільний ЄСВ:</strong> можна платити більше мінімуму для вищої пенсії</li>
+                      <li>• <strong>Мінімум ({taxYear}):</strong> {config.esvMin.toLocaleString('uk-UA')} грн/міс (22% від мінімалки {config.minWage.toLocaleString('uk-UA')} грн)</li>
+                      <li>• <strong>Максимум ({taxYear}):</strong> {config.esvMax.toLocaleString('uk-UA')} грн/міс (22% від {config.esvMaxBaseMultiplier} мінзарплат — {config.esvMaxBase.toLocaleString('uk-UA')} грн)</li>
+                      <li>• <strong>За квартал (мінімум):</strong> {(Math.round(config.esvMin * 3 * 100) / 100).toLocaleString('uk-UA')} грн</li>
+                      <li>• <strong>Термін сплати:</strong> до 20 числа місяця, що настає за кварталом</li>
                     </ul>
                   </div>
 

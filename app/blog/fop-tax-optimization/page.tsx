@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { TrendingDown, Shield, Calculator, ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Легальна оптимізація податків для ФОП 2026: 7 способів | ФОП Помічник',
+  title: 'Легальна оптимізація податків для ФОП 2027: 7 способів | ФОП Помічник',
   description: 'Як легально зменшити податки ФОП: вибір групи, витрати, ЄСВ, договори. Законні способи оптимізації податкового навантаження для підприємців.',
   keywords: 'оптимізація податків ФОП, як зменшити податки, податкова оптимізація, легальні способи',
   openGraph: {
@@ -29,10 +29,10 @@ export default function FopTaxOptimizationPage() {
         <article className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-8 md:p-12">
           <header className="mb-8">
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4">
-              7 легальних способів оптимізувати податки для ФОП у 2026
+              7 легальних способів оптимізувати податки для ФОП у 2027
             </h1>
             <div className="flex items-center gap-4 text-slate-600 dark:text-slate-400 text-sm">
-              <time dateTime="2026-01-08">8 січня 2026</time>
+              <time dateTime="2026-12-09">Оновлено: 9 грудня 2026</time>
               <span>•</span>
               <span>Читання: 13 хв</span>
             </div>

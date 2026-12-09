@@ -74,6 +74,18 @@ export default function TaxCalendarPage() {
             <time>Оновлено: 30 квітня 2026</time><span>•</span><span>Читання: 7 хв</span>
           </div>
 
+          <div className="mb-8 p-5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 not-prose">
+            <p className="text-sm text-blue-900 dark:text-blue-200 m-0">
+              <strong>Вже доступний календар на 2027 рік!</strong> Дивіться актуальні дедлайни сплати та декларацій.
+            </p>
+            <Link
+              href="/blog/fop-tax-calendar-2027"
+              className="inline-flex items-center justify-center rounded-md bg-blue-600 px-3 py-2 text-xs font-semibold text-white hover:bg-blue-700 shrink-0 no-underline"
+            >
+              Календар 2027 →
+            </Link>
+          </div>
+
           <div className="bg-blue-50 dark:bg-blue-950/30 border-l-4 border-blue-500 p-6 mb-8 not-prose rounded-r-lg">
             <div className="flex items-start gap-3">
               <Calendar className="h-6 w-6 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-1" />

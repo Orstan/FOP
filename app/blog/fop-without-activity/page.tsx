@@ -3,11 +3,11 @@ import Link from 'next/link'
 import { PauseCircle, Calculator, ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'ФОП без діяльності: чи потрібно платити податки у 2026 році | ФОП Помічник',
+  title: 'ФОП без діяльності: чи потрібно платити податки у 2027 році | ФОП Помічник',
   description: 'Що робити якщо ФОП не працює: чи потрібно платити єдиний податок та ЄСВ, як подавати нульову звітність. Скільки коштує утримання неактивного ФОП.',
   keywords: 'ФОП без діяльності, нульова звітність ФОП, ФОП не працює, податки при відсутності доходу',
   openGraph: {
-    title: 'ФОП без діяльності: податки та звітність у 2026 році',
+    title: 'ФОП без діяльності: податки та звітність у 2027 році',
     description: 'Детальний гайд про утримання неактивного ФОП та обов\'язкові платежі',
     type: 'article',
     publishedTime: '2026-01-08',
@@ -29,10 +29,10 @@ export default function FopWithoutActivityPage() {
         <article className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-8 md:p-12">
           <header className="mb-8">
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4">
-              ФОП без діяльності: чи потрібно платити податки у 2026?
+              ФОП без діяльності: чи потрібно платити податки у 2027?
             </h1>
             <div className="flex items-center gap-4 text-slate-600 dark:text-slate-400 text-sm">
-              <time dateTime="2026-01-08">8 січня 2026</time>
+              <time dateTime="2026-12-09">Оновлено: 9 грудня 2026</time>
               <span>•</span>
               <span>Читання: 7 хв</span>
             </div>
@@ -114,11 +114,11 @@ export default function FopWithoutActivityPage() {
             </ul>
 
             <div className="bg-blue-50 dark:bg-blue-950 p-6 rounded-lg my-6">
-              <h3 className="text-xl font-bold mb-4">Розмір ЄСВ у 2026 році</h3>
+              <h3 className="text-xl font-bold mb-4">Розмір ЄСВ у 2027 році</h3>
               <p className="mb-2">
-                <strong>Мінімальна база:</strong> 1 мінімальна зарплата = 8,000 грн (приблизно)<br/>
+                <strong>Мінімальна база:</strong> 1 мінімальна зарплата = 9 546 грн (проєкт Держбюджету-2027)<br/>
                 <strong>Ставка ЄСВ:</strong> 22%<br/>
-                <strong>Мінімальний платіж:</strong> 8,000 × 22% = <strong>1,760 грн/міс</strong>
+                <strong>Мінімальний платіж:</strong> 9 546 × 22% = <strong>2 100,12 грн/міс</strong> (6 300,36 грн/кв)
               </p>
               <p className="text-sm text-slate-600 dark:text-slate-400 mb-0">
                 * Можна платити більше для збільшення майбутньої пенсії
