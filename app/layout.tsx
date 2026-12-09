@@ -8,6 +8,8 @@ import { GoogleAdSense } from "@/components/google-adsense";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { MobileNav } from "@/components/mobile-nav";
+import { AIAssistantDrawer } from "@/components/ai/ai-assistant-drawer";
+import { AIAssistantFAB } from "@/components/ai/ai-assistant-fab";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -101,7 +103,7 @@ export default function RootLayout({
         <Script
           defer
           src="https://cloud.umami.is/script.js"
-          data-website-id="7fdd9d0a-1d7b-42d4-9fad-f1c66cf3b6f9"
+          data-website-id="0209f93e-e848-44fe-944a-c674bacd4875"
           strategy="afterInteractive"
         />
         <Script
@@ -144,6 +146,8 @@ export default function RootLayout({
             {children}
             <Footer />
             <MobileNav />
+            <AIAssistantFAB />
+            <AIAssistantDrawer />
           </div>
         </ThemeProvider>
       </body>
