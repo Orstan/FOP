@@ -71,6 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
 
   const blogPosts = [
+    'yak-vidkryty-fop-u-2027-rotsi-cherez-diyu-pokrokova-instrukt',
     'fop-taxes-2027',
     'fop-tax-calendar-2027',
     'military-tax-fop-2027',

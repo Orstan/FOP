@@ -19,6 +19,15 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = [
     {
+      title: "Як відкрити ФОП у 2027 році через Дію: покрокова інструкція",
+      description: "відкрити ФОП 2027 - детальний гайд для підприємців",
+      slug: "yak-vidkryty-fop-u-2027-rotsi-cherez-diyu-pokrokova-instrukt",
+      date: "2026-12-11",
+      readTime: "3 хв",
+      category: "Реєстрація",
+      available: true,
+    },
+    {
       title: "Податки ФОП у 2027 році: повний гід по ставках, лімітах та ЄСВ",
       description: "Нова мінімальна зарплата 9 546 грн, прожитковий мінімум 3 691 грн, ЄСВ 2 100,12 грн, ВЗ 954,60 грн та нові ліміти доходів ФОП 1–3 груп",
       slug: "fop-taxes-2027",
