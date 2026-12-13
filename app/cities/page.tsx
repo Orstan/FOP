@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { citiesData } from '@/lib/cities-data';
+import { getBilingualAlternates } from '@/lib/i18n-routes';
 import { MapPin, TrendingUp } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -17,9 +18,7 @@ export const metadata: Metadata = {
     'міста України',
     'бізнес консультації',
   ],
-  alternates: {
-    canonical: '/cities',
-  },
+  alternates: getBilingualAlternates('/cities', 'uk'),
   openGraph: {
     title: 'ФОП у Містах України - Інструменти для Підприємців',
     description: 'Безкоштовні калькулятори податків та документи для ФОП у всіх містах України',

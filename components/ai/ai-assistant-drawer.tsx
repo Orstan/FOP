@@ -22,6 +22,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { useAIAssistantStore } from '@/lib/ai-assistant-store';
+import { getSwitchTarget } from '@/lib/i18n-routes';
 
 interface Message {
   id: string;
@@ -144,7 +145,7 @@ export function AIAssistantDrawer() {
         const recognition = new SpeechRecognition();
         recognition.continuous = false;
         recognition.interimResults = true;
-        recognition.lang = 'uk-UA';
+        recognition.lang = isRu ? 'ru-RU' : 'uk-UA';
 
         recognition.onresult = (event: any) => {
           let transcript = '';
@@ -168,11 +169,15 @@ export function AIAssistantDrawer() {
         recognitionRef.current = recognition;
       }
     }
-  }, []);
+  }, [isRu]);
 
   const toggleListening = () => {
     if (!recognitionRef.current) {
-      alert('Ваш браузер не підтримує розпізнавання голосу. Рекомендуємо Google Chrome або Microsoft Edge.');
+      alert(
+        isRu
+          ? 'Ваш браузер не поддерживает распознавание голоса. Рекомендуем Google Chrome или Microsoft Edge.'
+          : 'Ваш браузер не підтримує розпізнавання голосу. Рекомендуємо Google Chrome або Microsoft Edge.'
+      );
       return;
     }
 
@@ -224,11 +229,11 @@ export function AIAssistantDrawer() {
 
       if (!res.ok) {
         const errorData = await res.json().catch(() => ({}));
-        throw new Error(errorData.error || `Помилка сервера (${res.status})`);
+        throw new Error(errorData.error || (isRu ? `Ошибка сервера (${res.status})` : `Помилка сервера (${res.status})`));
       }
 
       if (!res.body) {
-        throw new Error('Немає відповіді від сервера.');
+        throw new Error(isRu ? 'Нет ответа от сервера.' : 'Немає відповіді від сервера.');
       }
 
       const reader = res.body.getReader();
@@ -253,9 +258,9 @@ export function AIAssistantDrawer() {
           msg.id === assistantId
             ? {
                 ...msg,
-                content: `⚠️ ${
-                  err?.message || 'Не вдалося отримати відповідь'
-                }. Будь ласка, спробуйте ще раз.`,
+                content: isRu
+                  ? `⚠️ ${err?.message || 'Не удалось получить ответ'}. Пожалуйста, попробуйте еще раз.`
+                  : `⚠️ ${err?.message || 'Не вдалося отримати відповідь'}. Будь ласка, спробуйте ще раз.`,
               }
             : msg
         )
@@ -346,7 +351,11 @@ export function AIAssistantDrawer() {
       }
 
       const title = match[1];
-      const href = match[2];
+      const rawHref = match[2];
+      const href =
+        isRu && rawHref.startsWith('/') && !rawHref.startsWith('/ru')
+          ? getSwitchTarget(rawHref, 'ru')
+          : rawHref;
 
       const isDocument = href.includes('/documents');
       const isCalculator = href.includes('/calculators');
@@ -470,9 +479,9 @@ export function AIAssistantDrawer() {
               {messages.length > 0 && (
                 <button
                   onClick={handleClearChat}
-                  title="Очистити чат"
+                  title={isRu ? 'Очистить чат' : 'Очистити чат'}
                   className="p-2 rounded-xl text-white/80 hover:text-white hover:bg-white/10 active:scale-95 transition-all cursor-pointer"
-                  aria-label="Очистити чат"
+                  aria-label={isRu ? 'Очистить чат' : 'Очистити чат'}
                 >
                   <RotateCcw className="w-4 h-4" />
                 </button>
@@ -481,7 +490,7 @@ export function AIAssistantDrawer() {
               <button
                 onClick={closeAssistant}
                 className="p-2 rounded-xl text-white/80 hover:text-white hover:bg-white/10 active:scale-95 transition-all cursor-pointer"
-                aria-label="Закрити"
+                aria-label={isRu ? 'Закрыть' : 'Закрити'}
               >
                 <X className="w-5 h-5" />
               </button>
@@ -566,12 +575,12 @@ export function AIAssistantDrawer() {
                                 {copiedIndex === idx ? (
                                   <>
                                     <Check className="w-3 h-3 text-green-500" />
-                                    <span className="text-green-500">Скопійовано</span>
+                                    <span className="text-green-500">{isRu ? 'Скопировано' : 'Скопійовано'}</span>
                                   </>
                                 ) : (
                                   <>
                                     <Copy className="w-3 h-3" />
-                                    <span>Копіювати</span>
+                                    <span>{isRu ? 'Копировать' : 'Копіювати'}</span>
                                   </>
                                 )}
                               </button>
@@ -614,14 +623,14 @@ export function AIAssistantDrawer() {
               <div className="mb-2 px-3 py-1.5 rounded-xl bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900 text-red-600 dark:text-red-400 text-xs flex items-center justify-between animate-pulse">
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
-                  <span>Слухаю... Говоріть запитання українською</span>
+                  <span>{isRu ? 'Слушаю... Говорите вопрос' : 'Слухаю... Говоріть запитання українською'}</span>
                 </div>
                 <button
                   type="button"
                   onClick={toggleListening}
                   className="font-bold underline text-[11px] cursor-pointer"
                 >
-                  Зупинити
+                  {isRu ? 'Остановить' : 'Зупинити'}
                 </button>
               </div>
             )}
@@ -635,8 +644,16 @@ export function AIAssistantDrawer() {
                     ? 'bg-red-500 text-white animate-bounce'
                     : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700'
                 }`}
-                title={isListening ? 'Зупинити голосовий ввід' : 'Голосовий ввід (мікрофон)'}
-                aria-label="Голосовий ввід"
+                title={
+                  isListening
+                    ? isRu
+                      ? 'Остановить голосовой ввод'
+                      : 'Зупинити голосовий ввід'
+                    : isRu
+                      ? 'Голосовой ввод (микрофон)'
+                      : 'Голосовий ввід (мікрофон)'
+                }
+                aria-label={isRu ? 'Голосовой ввод' : 'Голосовий ввід'}
               >
                 {isListening ? <MicOff className="w-4 h-4" /> : <Mic className="w-4 h-4" />}
               </button>
@@ -655,7 +672,7 @@ export function AIAssistantDrawer() {
                 type="submit"
                 disabled={!input.trim() || isLoading}
                 className="p-2 sm:p-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-40 disabled:hover:bg-blue-600 text-white shadow-md shadow-blue-500/20 active:scale-95 transition-all flex items-center justify-center shrink-0 cursor-pointer"
-                aria-label="Надіслати"
+                aria-label={isRu ? 'Отправить' : 'Надіслати'}
               >
                 <Send className="w-4 h-4" />
               </button>

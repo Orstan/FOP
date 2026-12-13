@@ -57,10 +57,10 @@ export function MobileNav() {
                 </span>
               </button>
               <Link
-                href="/cities"
+                href={`${prefix}/cities`}
                 onClick={() => setIsMenuOpen(false)}
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-all ${
-                  isActive("/cities")
+                  isActive(`${prefix}/cities`)
                     ? "bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 font-semibold"
                     : "text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"
                 }`}

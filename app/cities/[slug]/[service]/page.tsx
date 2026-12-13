@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getCityBySlug, getAllCitySlugs } from '@/lib/cities-data';
 import { getServiceBySlug, getAllServiceSlugs } from '@/lib/services-data';
+import { getBilingualAlternates } from '@/lib/i18n-routes';
 import { Button } from '@/components/ui/button';
 import { MapPin, ArrowRight } from 'lucide-react';
 
@@ -60,9 +61,7 @@ export async function generateMetadata({ params }: CityServicePageProps): Promis
       'калькулятор',
       'документи ФОП',
     ],
-    alternates: {
-      canonical: `/cities/${slug}/${service}`,
-    },
+    alternates: getBilingualAlternates(`/cities/${slug}/${service}`, 'uk'),
     openGraph: {
       title,
       description,

@@ -51,7 +51,7 @@ export function Header() {
             {isRu ? "Калькуляторы" : "Калькулятори"}
           </Link>
           <Link
-            href="/cities"
+            href={`${prefix}/cities`}
             className="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors whitespace-nowrap"
           >
             {isRu ? "Города" : "Міста"}

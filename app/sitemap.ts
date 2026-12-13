@@ -284,6 +284,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly' as const,
       priority: 0.85,
     })),
+    {
+      url: `${baseUrl}/ru/cities`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    },
+    ...topCities.map((slug) => ({
+      url: `${baseUrl}/ru/cities/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
   ]
 
   return [

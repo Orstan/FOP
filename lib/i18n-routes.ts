@@ -42,6 +42,7 @@ export const BILINGUAL_UK_PATHS = new Set<string>([
   "/about",
   "/contact",
   "/sponsors",
+  "/cities",
   "/calculators",
   ...BILINGUAL_CALCULATOR_SLUGS.map((s) => `/calculators/${s}`),
   "/documents",
@@ -69,7 +70,7 @@ export function getSwitchTarget(pathname: string, targetLocale: "uk" | "ru"): st
     return ukEquivalent;
   }
 
-  if (BILINGUAL_UK_PATHS.has(ukEquivalent)) {
+  if (BILINGUAL_UK_PATHS.has(ukEquivalent) || ukEquivalent.startsWith("/cities/")) {
     return toRuPath(ukEquivalent);
   }
   return "/ru";

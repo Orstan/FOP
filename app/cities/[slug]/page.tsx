@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getCityBySlug, getAllCitySlugs, type CityData } from '@/lib/cities-data';
+import { getBilingualAlternates } from '@/lib/i18n-routes';
 import { Button } from '@/components/ui/button';
 import { Calculator, FileText, BookOpen, MapPin, Users, TrendingUp } from 'lucide-react';
 
@@ -48,9 +49,7 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
       `єдиний податок ${city.name}`,
       `консультація підприємця ${city.name}`,
     ],
-    alternates: {
-      canonical: `/cities/${slug}`,
-    },
+    alternates: getBilingualAlternates(`/cities/${slug}`, 'uk'),
     openGraph: {
       title,
       description,
@@ -251,10 +250,10 @@ export default async function CityPage({ params }: CityPageProps) {
                   <p className="text-sm text-muted-foreground">Створення рахунків</p>
                 </Link>
                 
-                <Link href={`/cities/${city.slug}/open-fop`} className="block bg-card border rounded-lg p-4 hover:shadow-lg hover:border-primary/50 transition-all">
-                  <div className="text-2xl mb-2">🚀</div>
-                  <h3 className="font-semibold mb-1">Відкрити ФОП</h3>
-                  <p className="text-sm text-muted-foreground">Інструкція відкриття</p>
+                <Link href={`/cities/${city.slug}/salary`} className="block bg-card border rounded-lg p-4 hover:shadow-lg hover:border-primary/50 transition-all">
+                  <div className="text-2xl mb-2">💵</div>
+                  <h3 className="font-semibold mb-1">Зарплата</h3>
+                  <p className="text-sm text-muted-foreground">Розрахунок ПДФО, ВЗ та ЄСВ</p>
                 </Link>
               </div>
             </div>

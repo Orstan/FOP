@@ -65,10 +65,10 @@ export function Footer() {
                 {isRu ? 'Популярные города' : 'Популярні міста'}
               </h3>
               <ul className="space-y-2 text-xs md:text-sm">
-                <li><Link href="/cities/kyiv" className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'ФОП Киев' : 'ФОП Київ'}</Link></li>
-                <li><Link href="/cities/lviv" className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'ФОП Львов' : 'ФОП Львів'}</Link></li>
-                <li><Link href="/cities/kharkiv" className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'ФОП Харьков' : 'ФОП Харків'}</Link></li>
-                <li><Link href="/cities" className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'Все города →' : 'Всі міста →'}</Link></li>
+                <li><Link href={`${prefix}/cities/kyiv`} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'ФОП Киев' : 'ФОП Київ'}</Link></li>
+                <li><Link href={`${prefix}/cities/lviv`} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'ФОП Львов' : 'ФОП Львів'}</Link></li>
+                <li><Link href={`${prefix}/cities/kharkiv`} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'ФОП Харьков' : 'ФОП Харків'}</Link></li>
+                <li><Link href={`${prefix}/cities`} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'Все города →' : 'Всі міста →'}</Link></li>
               </ul>
             </div>
             
