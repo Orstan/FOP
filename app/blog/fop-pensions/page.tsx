@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description: 'Детальний гайд про пенсійні виплати для підприємців в Україні',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/fop-pensions",
+  },
 }
 
 export default function FopPensionsPage() {

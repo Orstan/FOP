@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description: 'Докладний гайд по вибору групи ФОП з порівняльною таблицею та калькулятором',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/choose-fop-group",
+  },
 }
 
 export default function ChooseFopGroupPage() {

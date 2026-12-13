@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році в Україні підприємці мають можливість отримати компенсацію за працевлаштування внутрішньо переміщених осіб (ВПО) та ветеранів. Це ініціатива, я",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/kompensatsiya-za-pratsevlashtuvannya-vpo-ta-veteraniv-u-2026",
+  },
 };
 
 export default function BlogPost() {

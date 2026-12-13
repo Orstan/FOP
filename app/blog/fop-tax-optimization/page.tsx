@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description: 'Детальний гайд по легальній податковій оптимізації для підприємців',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/fop-tax-optimization",
+  },
 }
 
 export default function FopTaxOptimizationPage() {

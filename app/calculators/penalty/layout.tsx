@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Калькулятор Пені та Штрафів 2027 - Розрахунок за ставкою НБУ 16,5%",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Калькулятор пені та штрафів 2027"
+        description="Безкоштовний онлайн-калькулятор податкової та комерційної пені за обліковою ставкою НБУ 16,5%."
+        url="/calculators/penalty"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

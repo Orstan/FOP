@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Відкриття інтернет-магазину як ФОП (фізична особа-підприємець) в Україні стає все більш популярним. Онлайн-торгівля надає можливість підприємцям розширити ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-vidkryty-internet-mahazyn-pokrokova-instruktsiya",
+  },
 };
 
 export default function BlogPost() {

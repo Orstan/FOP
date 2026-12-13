@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році питання сплати єдиного соціального внеску (ЄСВ) для фізичних осіб-підприємців (ФОП) залишається актуальним, особливо в умовах воєнного стану. Б",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yesv-dlya-fop-2026-khto-mozhe-ne-platyty-pid-chas-voyennoho-",
+  },
 };
 
 export default function BlogPost() {

@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році фізичні особи-підприємці (ФОП) в Україні продовжують стикатися з важливими фінансовими зобов'язаннями, зокрема, сплатою єдиного соціального вне",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/shtrafy-za-nesvoyechasnu-splatu-yesv-ta-yep-u-2026-rotsi",
+  },
 };
 
 export default function BlogPost() {

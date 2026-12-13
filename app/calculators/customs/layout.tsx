@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Калькулятор Розмитнення Авто 2027 - Мито, Акциз, ПДВ Онлайн",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Калькулятор розмитнення авто в Україні 2027"
+        description="Безкоштовний онлайн-калькулятор мита, акцизу та ПДВ для розмитнення авто в Україні."
+        url="/calculators/customs"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

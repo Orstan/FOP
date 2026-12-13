@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Зовнішньоекономічна діяльність ФОП у 2026 році стає все більш актуальною. Важливим елементом цієї діяльності є укладання ЗЕД контрактів, які регулюють умов",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/zed-kontrakt-dlya-fop-zrazok-ta-vymohy-2026",
+  },
 };
 
 export default function BlogPost() {

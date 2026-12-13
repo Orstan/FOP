@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Дропшипінг став популярною моделлю бізнесу серед фізичних осіб-підприємців (ФОП) в Україні. У 2026 році важливо знати, як правильно організувати свій бізне",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/dropshypinh-fop-2026-yak-pravyl-no-vesty-oblik-ta-platyty-po",
+  },
 };
 
 export default function BlogPost() {

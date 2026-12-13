@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році декретні виплати для фізичних осіб-підприємців (ФОП) залишаються важливим питанням для багатьох підприємців в Україні. У цій статті ми розгляне",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/dekretni-vyplaty-dlya-fop-2026-yak-oformyty-ta-otrymaty",
+  },
 };
 
 export default function BlogPost() {

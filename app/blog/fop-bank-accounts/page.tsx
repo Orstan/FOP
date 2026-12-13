@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description: 'Детальний огляд банківських рахунків для підприємців з порівняльною таблицею',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/fop-bank-accounts",
+  },
 }
 
 export default function FopBankAccountsPage() {

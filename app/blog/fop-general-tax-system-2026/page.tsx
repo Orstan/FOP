@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     description: "Детальний розбір загальної системи: податки, ставки, для кого підходить, як перейти",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/fop-general-tax-system-2026",
+  },
 };
 
 export default function FOPGeneralTaxSystemPage() {

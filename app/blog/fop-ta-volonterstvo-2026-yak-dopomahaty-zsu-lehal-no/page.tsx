@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році питання волонтерства стало надзвичайно актуальним для фізичних осіб-підприємців (ФОП) в Україні. Багато підприємців прагнуть підтримати Збройні",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/fop-ta-volonterstvo-2026-yak-dopomahaty-zsu-lehal-no",
+  },
 };
 
 export default function BlogPost() {

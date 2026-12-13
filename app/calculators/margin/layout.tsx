@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Калькулятор Маржі та Наценки - Розрахунок Прибутку Онлайн 2027",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Калькулятор маржі та націнки"
+        description="Безкоштовний онлайн-калькулятор маржі, націнки та прибутку для підприємців і торгівлі."
+        url="/calculators/margin"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

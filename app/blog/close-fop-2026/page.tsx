@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description: 'Все про закриття ФОП: документи, терміни, борги та способи закриття',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/close-fop-2026",
+  },
 }
 
 export default function CloseFopPage() {

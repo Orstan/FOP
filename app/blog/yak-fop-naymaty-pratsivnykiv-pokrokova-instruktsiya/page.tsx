@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Найм працівників ФОП є важливим етапом у розвитку бізнесу. Правильний підбір кадрів та оформлення трудових договорів забезпечує стабільність та ефективніст",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-naymaty-pratsivnykiv-pokrokova-instruktsiya",
+  },
 };
 
 export default function BlogPost() {

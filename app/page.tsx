@@ -1,16 +1,24 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { FileText, Calculator, BookOpen, ArrowRight, Download, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { OrganizationStructuredData, WebApplicationStructuredData } from "@/components/structured-data";
+import { OrganizationStructuredData, WebApplicationStructuredData, WebSiteStructuredData } from "@/components/structured-data";
 import { DonationWidget } from "@/components/donation-widget";
 import { AIHeroButton, AICardButton } from "@/components/ai/ai-hero-button";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 dark:from-gray-950 dark:to-gray-900">
       <OrganizationStructuredData />
+      <WebSiteStructuredData />
       <WebApplicationStructuredData />
 
       <main>

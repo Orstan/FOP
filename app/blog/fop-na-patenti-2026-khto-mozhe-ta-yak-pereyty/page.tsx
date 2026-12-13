@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "В Україні система оподаткування фізичних осіб-підприємців (ФОП) на патенті стає все популярнішою. У 2026 році ця система обіцяє ще більше можливостей для п",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/fop-na-patenti-2026-khto-mozhe-ta-yak-pereyty",
+  },
 };
 
 export default function BlogPost() {

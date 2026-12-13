@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     description: "Детальний розбір лікарняних виплат для підприємців: умови, розміри, як оформити через ФСС",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/fop-sick-leave-2026",
+  },
 };
 
 export default function FOPSickLeavePage() {

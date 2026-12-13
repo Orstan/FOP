@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Ліквідація фізичної особи-підприємця (ФОП) в Україні може бути складною процедурою, особливо якщо існують борги. У цій статті ми розглянемо, як відбуваєтьс",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/likvidatsiya-fop-z-borhamy-chy-mozhlyvo-i-yaki-naslidky",
+  },
 };
 
 export default function BlogPost() {

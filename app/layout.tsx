@@ -43,9 +43,6 @@ export const metadata: Metadata = {
     telephone: false,
   },
   metadataBase: new URL('https://www.fop-help.com'),
-  alternates: {
-    canonical: '/',
-  },
   openGraph: {
     type: "website",
     locale: "uk_UA",
@@ -86,6 +83,7 @@ export const metadata: Metadata = {
   other: {
     'google-adsense-account': 'ca-pub-7434166826056099',
     'verify-admitad': 'e1700be9e6',
+    'llms-txt': 'https://www.fop-help.com/llms.txt',
   },
 };
 

@@ -4,7 +4,7 @@ export function ArticleStructuredData({
   datePublished, 
   dateModified,
   authorName = "ФОП Помічник",
-  image = "https://fop-help.com/og-image.png"
+  image = "https://www.fop-help.com/og-image.png"
 }: {
   title: string;
   description: string;
@@ -19,19 +19,21 @@ export function ArticleStructuredData({
     "headline": title,
     "description": description,
     "image": image,
+    "inLanguage": "uk-UA",
     "datePublished": datePublished,
     "dateModified": dateModified || datePublished,
     "author": {
       "@type": "Organization",
       "name": authorName,
-      "url": "https://fop-help.com"
+      "url": "https://www.fop-help.com"
     },
     "publisher": {
       "@type": "Organization",
       "name": "ФОП Помічник",
+      "url": "https://www.fop-help.com",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://fop-help.com/logo.png"
+        "url": "https://www.fop-help.com/logo.png"
       }
     }
   };
@@ -105,18 +107,36 @@ export function OrganizationStructuredData() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "ФОП Помічник",
-    "description": "Безкоштовний конструктор документів, розумні калькулятори податків та експертний блог для українських підприємців",
-    "url": "https://fop-help.com",
-    "logo": "https://fop-help.com/logo.png",
-    "sameAs": [
-      "https://facebook.com/fop-helper",
-      "https://t.me/fop_helper"
-    ],
+    "alternateName": "FOP Help Ukraine",
+    "description": "Безкоштовний онлайн-конструктор договорів і документів (PDF), розумні калькулятори податків ФОП 2027, ЄСВ, зарплати та експертний блог для українських підприємців",
+    "url": "https://www.fop-help.com",
+    "logo": "https://www.fop-help.com/logo.png",
+    "areaServed": "UA",
+    "knowsLanguage": ["uk", "en"],
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "Customer Support",
+      "url": "https://www.fop-help.com/contact",
       "availableLanguage": ["Ukrainian", "English"]
     }
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+    />
+  );
+}
+
+export function WebSiteStructuredData() {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ФОП Помічник",
+    "url": "https://www.fop-help.com",
+    "inLanguage": "uk-UA",
+    "description": "Безкоштовні онлайн-калькулятори податків ФОП 2027 та конструктор юридичних документів (договори, акти, рахунки) у PDF для підприємців України"
   };
 
   return (
@@ -132,21 +152,65 @@ export function WebApplicationStructuredData() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "ФОП Помічник",
-    "description": "Конструктор документів та калькулятори для українських підприємців",
+    "url": "https://www.fop-help.com",
+    "description": "Безкоштовний конструктор документів (14 шаблонів PDF) та 10 калькуляторів податків, ЄСВ і фінансів для українських підприємців",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Any",
+    "inLanguage": "uk-UA",
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "UAH"
     },
     "featureList": [
-      "Конструктор договорів",
-      "Калькулятор податків ФОП",
-      "Калькулятор ЄСВ",
-      "Генерація PDF документів",
-      "SEO блог для підприємців"
+      "Конструктор договорів надання послуг, оренди, NDA, купівлі-продажу",
+      "Генератор актів виконаних робіт та рахунків-фактур (PDF)",
+      "Калькулятор податків ФОП 1, 2, 3 груп (2027/2026)",
+      "Калькулятор ЄСВ, зарплати, пені, відпускних та розмитнення",
+      "AI-Помічник для ФОП України",
+      "База знань та податковий календар 2027"
     ]
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+    />
+  );
+}
+
+export function ToolStructuredData({
+  name,
+  description,
+  url,
+  category = "BusinessApplication",
+}: {
+  name: string;
+  description: string;
+  url: string;
+  category?: string;
+}) {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": name,
+    "description": description,
+    "url": `https://www.fop-help.com${url}`,
+    "applicationCategory": category,
+    "operatingSystem": "Any",
+    "inLanguage": "uk-UA",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "UAH",
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": "ФОП Помічник",
+      "url": "https://www.fop-help.com",
+    },
   };
 
   return (

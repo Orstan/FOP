@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Реєстрація ПРРО (програмного реєстратора розрахункових операцій) є важливим кроком для фізичних осіб-підприємців в Україні. Сьогодні ми розглянемо, як заре",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-zareyestruvaty-prro-checkbox-abo-vchasno-dlya-fop",
+  },
 };
 
 export default function BlogPost() {

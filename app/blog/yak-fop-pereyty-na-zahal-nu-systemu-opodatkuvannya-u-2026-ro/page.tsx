@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Перехід на загальну систему оподаткування для фізичних осіб-підприємців (ФОП) у 2026 році може бути важливим етапом у розвитку вашого бізнесу. У цій статті",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-pereyty-na-zahal-nu-systemu-opodatkuvannya-u-2026-ro",
+  },
 };
 
 export default function BlogPost() {

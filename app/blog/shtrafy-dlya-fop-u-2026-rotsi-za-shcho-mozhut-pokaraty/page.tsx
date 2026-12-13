@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році фізичні особи-підприємці (ФОП) в Україні стикаються з новими викликами, пов'язаними зі штрафами та фінансовою відповідальністю. Розуміння основ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/shtrafy-dlya-fop-u-2026-rotsi-za-shcho-mozhut-pokaraty",
+  },
 };
 
 export default function BlogPost() {

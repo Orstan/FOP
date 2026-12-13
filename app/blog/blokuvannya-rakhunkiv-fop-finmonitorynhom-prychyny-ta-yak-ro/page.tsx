@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Блокування рахунків фізичних осіб-підприємців (ФОП) в Україні стало частим явищем, особливо через дії фінансового моніторингу. У цій статті ми розглянемо о",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/blokuvannya-rakhunkiv-fop-finmonitorynhom-prychyny-ta-yak-ro",
+  },
 };
 
 export default function BlogPost() {

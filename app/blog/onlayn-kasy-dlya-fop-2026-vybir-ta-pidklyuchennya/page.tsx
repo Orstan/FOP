@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "З 2026 року впровадження онлайн-кас для фізичних осіб-підприємців (ФОП) в Україні стає ще актуальнішим. Онлайн-каси забезпечують швидкість обслуговування, ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/onlayn-kasy-dlya-fop-2026-vybir-ta-pidklyuchennya",
+  },
 };
 
 export default function BlogPost() {

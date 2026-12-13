@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Отримання витягу з реєстру платників єдиного податку є важливим етапом для фізичних осіб-підприємців в Україні. Це документ підтверджує статус підприємця т",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-otrymaty-vytyah-z-reyestru-platnykiv-yedynoho-podatku-on",
+  },
 };
 
 export default function BlogPost() {

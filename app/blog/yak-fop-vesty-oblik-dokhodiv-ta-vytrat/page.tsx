@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Облік доходів та витрат є важливою складовою діяльності фізичних осіб-підприємців (ФОП) в Україні. Правильний облік допомагає контролювати фінанси, уникати",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-vesty-oblik-dokhodiv-ta-vytrat",
+  },
 };
 
 export default function BlogPost() {

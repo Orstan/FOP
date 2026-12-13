@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У сучасному бізнес-середовищі в Україні питання реєстраторів розрахункових операцій (РРО) для фізичних осіб-підприємців (ФОП) 2 групи набуває все більшої а",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/rro-dlya-fop-2-hrupy-vynyatky-ta-pravyla",
+  },
 };
 
 export default function BlogPost() {

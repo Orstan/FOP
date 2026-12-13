@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Калькулятор ЄСВ 2027 - Розрахунок Єдиного Соціального Внеску для ФОП Онлайн",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Калькулятор ЄСВ 2027 для ФОП"
+        description="Безкоштовний онлайн-калькулятор єдиного соціального внеску (ЄСВ) для ФОП України на 2027 та 2026 роки."
+        url="/calculators/esv"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

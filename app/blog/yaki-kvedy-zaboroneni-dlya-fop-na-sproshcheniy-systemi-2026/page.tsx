@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Фізичні особи-підприємці (ФОП) в Україні мають можливість обирати спрощену систему оподаткування, що спрощує ведення бізнесу. Проте, деякі види діяльності ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yaki-kvedy-zaboroneni-dlya-fop-na-sproshcheniy-systemi-2026",
+  },
 };
 
 export default function BlogPost() {

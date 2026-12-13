@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Калькулятор Відпускних 2027 - Розрахунок Відпускних Виплат Онлайн",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Калькулятор відпускних 2027"
+        description="Безкоштовний онлайн-калькулятор відпускних виплат та податків із них в Україні."
+        url="/calculators/vacation"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

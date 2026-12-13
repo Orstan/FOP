@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Грант Дія у рамках програми \"Власна справа\" пропонує фінансову підтримку для фізичних осіб-підприємців в Україні. Ця програма надає можливості для розвитку",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-otrymaty-hrant-vid-diyi-prohrama-vlasna-sprava",
+  },
 };
 
 export default function BlogPost() {

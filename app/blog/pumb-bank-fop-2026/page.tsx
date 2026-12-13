@@ -19,6 +19,9 @@ export const metadata: Metadata = {
     description: "Детальний огляд ПУМБ для підприємців: переваги, тарифи, як відкрити рахунок",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/pumb-bank-fop-2026",
+  },
 };
 
 export default function PUMBFOPPage() {

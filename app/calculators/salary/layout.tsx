@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Калькулятор Зарплати 2027 - ПДФО, Військовий Збір 5%, ЄСВ Онлайн",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Калькулятор зарплати 2027 (ПДФО 18%, ВЗ 5%, ЄСВ 22%)"
+        description="Безкоштовний онлайн-калькулятор чистої зарплати на руки та навантаження на роботодавця в Україні у 2027 році."
+        url="/calculators/salary"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

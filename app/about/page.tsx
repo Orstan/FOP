@@ -9,7 +9,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Про ФОП Помічник - місія та цінності',
     description: 'Наша мета - зробити ведення бізнесу в Україні простим та доступним для кожного',
-  }
+  },
+  alternates: {
+    canonical: '/about',
+  },
 }
 
 export default function AboutPage() {

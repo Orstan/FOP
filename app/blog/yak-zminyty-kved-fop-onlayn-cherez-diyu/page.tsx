@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Зміна КВЕД (коди видів економічної діяльності) є важливим кроком для фізичних осіб-підприємців в Україні. У 2026 році цей процес став ще простішим завдяки ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-zminyty-kved-fop-onlayn-cherez-diyu",
+  },
 };
 
 export default function BlogPost() {

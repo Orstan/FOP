@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "В Україні військовий збір є важливим елементом податкової системи, який стосується як фізичних осіб, так і підприємців. У 2026 році правила та ставки війсь",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/viys-kovyy-zbir-dlya-fop-stavky-ta-pravyla-splaty-2026",
+  },
 };
 
 export default function BlogPost() {

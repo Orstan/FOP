@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Електронний підпис (ЕЦП) став важливим інструментом для фізичних осіб-підприємців (ФОП) в Україні. Він дозволяє не тільки спростити документообіг, а й забе",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/elektronnyy-pidpys-dlya-fop-yak-otrymaty-ta-vykorystovuvaty",
+  },
 };
 
 export default function BlogPost() {

@@ -1,7 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getAllCitySlugs } from '@/lib/cities-data'
 import { getAllServiceSlugs } from '@/lib/services-data'
-import { getAllBlogTopicSlugs } from '@/lib/blog-topics-data'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.fop-help.com'
@@ -13,6 +12,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,
       priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/about`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/contact`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/sponsors`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.5,
     },
   ]
 
@@ -30,15 +47,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ].map((slug) => ({
     url: `${baseUrl}/calculators/${slug}`,
     lastModified: currentDate,
-    changeFrequency: 'monthly' as const,
-    priority: 0.9,
+    changeFrequency: 'weekly' as const,
+    priority: 0.95,
   }))
 
   calculators.unshift({
     url: `${baseUrl}/calculators`,
     lastModified: currentDate,
-    changeFrequency: 'monthly' as const,
-    priority: 0.9,
+    changeFrequency: 'weekly' as const,
+    priority: 0.95,
   })
 
   const documents = [
@@ -59,15 +76,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ].map((slug) => ({
     url: `${baseUrl}/documents/${slug}`,
     lastModified: currentDate,
-    changeFrequency: 'monthly' as const,
-    priority: 0.9,
+    changeFrequency: 'weekly' as const,
+    priority: 0.95,
   }))
 
   documents.unshift({
     url: `${baseUrl}/documents`,
     lastModified: currentDate,
-    changeFrequency: 'monthly' as const,
-    priority: 0.9,
+    changeFrequency: 'weekly' as const,
+    priority: 0.95,
   })
 
   const blogPosts = [
@@ -181,32 +198,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   })
 
-  // Генерація комбінацій місто + послуга (2250+ URLs)
+  // Включаємо комбінації місто + послуга лише для ТОП-20 обласних центрів,
+  // щоб не розмивати Crawl Budget Google та Bing тисячами шаблонних сторінок
+  const topCities = [
+    'kyiv', 'kharkiv', 'odesa', 'dnipro', 'lviv', 'zaporizhzhia', 'kryvyi-rih',
+    'mykolaiv', 'vinnytsia', 'poltava', 'chernihiv', 'cherkasy', 'khmelnytskyi',
+    'chernivtsi', 'zhytomyr', 'sumy', 'rivne', 'ivano-frankivsk', 'ternopil', 'lutsk',
+  ].filter((slug) => citySlugs.includes(slug))
+
   const serviceSlugs = getAllServiceSlugs()
   const cityServices: MetadataRoute.Sitemap = []
-  
-  for (const citySlug of citySlugs) {
+
+  for (const citySlug of topCities) {
     for (const serviceSlug of serviceSlugs) {
       cityServices.push({
         url: `${baseUrl}/cities/${citySlug}/${serviceSlug}`,
         lastModified: currentDate,
         changeFrequency: 'monthly' as const,
         priority: 0.6,
-      })
-    }
-  }
-
-  // Генерація блог-комбінацій тема-місто (4500+ URLs)
-  const topicSlugs = getAllBlogTopicSlugs()
-  const blogCityPosts: MetadataRoute.Sitemap = []
-  
-  for (const topicSlug of topicSlugs) {
-    for (const citySlug of citySlugs) {
-      blogCityPosts.push({
-        url: `${baseUrl}/blog/${topicSlug}-${citySlug}`,
-        lastModified: currentDate,
-        changeFrequency: 'monthly' as const,
-        priority: 0.7,
       })
     }
   }
@@ -218,6 +227,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogPosts,
     ...cities,
     ...cityServices,
-    ...blogCityPosts,
   ]
 }

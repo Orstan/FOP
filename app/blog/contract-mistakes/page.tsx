@@ -8,6 +8,9 @@ export const metadata = {
   title: "ТОП-5 помилок у договорі про надання послуг | ФОП Помічник",
   description: "Аналіз найпоширеніших помилок у договорах ФОП та як їх уникнути. Практичні поради юриста для підприємців.",
   keywords: "договір ФОП, помилки в договорі, юридичні поради, договір надання послуг",
+  alternates: {
+    canonical: "/blog/contract-mistakes",
+  },
 };
 
 export default function ContractMistakesArticle() {

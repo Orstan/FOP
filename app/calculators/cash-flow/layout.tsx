@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Cash Flow Калькулятор - Грошовий Потік Бізнесу Онлайн 2027",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Cash Flow калькулятор грошового потоку ФОП"
+        description="Безкоштовний онлайн-калькулятор грошового потоку та рентабельності для малого бізнесу та ФОП."
+        url="/calculators/cash-flow"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

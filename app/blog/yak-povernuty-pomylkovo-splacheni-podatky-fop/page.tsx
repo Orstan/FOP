@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Повернення податків ФОП є важливою темою для підприємців в Україні, оскільки помилки у сплаті податків можуть призвести до зайвих витрат. У цій статті ми р",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-povernuty-pomylkovo-splacheni-podatky-fop",
+  },
 };
 
 export default function BlogPost() {

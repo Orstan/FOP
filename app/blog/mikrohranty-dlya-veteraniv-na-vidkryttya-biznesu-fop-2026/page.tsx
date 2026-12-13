@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "В Україні програми підтримки ветеранів стають все більш актуальними, особливо в контексті розвитку підприємництва. Мікрогранти для ветеранів на відкриття б",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/mikrohranty-dlya-veteraniv-na-vidkryttya-biznesu-fop-2026",
+  },
 };
 
 export default function BlogPost() {

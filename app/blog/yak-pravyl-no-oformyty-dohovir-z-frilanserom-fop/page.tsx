@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Оформлення договору з фрілансером є важливим етапом співпраці для фізичних осіб-підприємців (ФОП) в Україні. Правильний договір допоможе уникнути непорозум",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-pravyl-no-oformyty-dohovir-z-frilanserom-fop",
+  },
 };
 
 export default function BlogPost() {

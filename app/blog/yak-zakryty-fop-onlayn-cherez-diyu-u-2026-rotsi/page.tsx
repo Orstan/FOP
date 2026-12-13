@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Закриття ФОП в Україні стає все простішим завдяки електронним послугам. У 2026 році підприємці можуть ліквідувати свій бізнес онлайн через платформу Дія, щ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-zakryty-fop-onlayn-cherez-diyu-u-2026-rotsi",
+  },
 };
 
 export default function BlogPost() {

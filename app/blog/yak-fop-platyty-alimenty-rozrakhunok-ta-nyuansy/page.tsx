@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2027 році питання виплати аліментів ФОП стало актуальним для багатьох підприємців в Україні. Важливо знати, як правильно розрахувати аліменти та в які те",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-platyty-alimenty-rozrakhunok-ta-nyuansy",
+  },
 };
 
 export default function BlogPost() {

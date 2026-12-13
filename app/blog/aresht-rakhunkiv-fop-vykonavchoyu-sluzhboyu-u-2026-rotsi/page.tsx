@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році питання арешту рахунків фізичних осіб-підприємців (ФОП) набуває особливої актуальності. Виконавча служба має право блокувати рахунки ФОП у випа",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/aresht-rakhunkiv-fop-vykonavchoyu-sluzhboyu-u-2026-rotsi",
+  },
 };
 
 export default function BlogPost() {

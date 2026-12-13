@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "В Україні все більше фізичних осіб-підприємців (ФОП) звертають увагу на криптовалюту як на можливість для розвитку бізнесу. Проте, як легально взаємодіяти ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/fop-ta-kryptovalyuta-yak-lehal-no-pratsyuvaty-z-krypto",
+  },
 };
 
 export default function BlogPost() {

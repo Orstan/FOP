@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Лізинг для ФОП стає все більш популярним рішенням для підприємців, які бажають придбати автомобіль для бізнесу без значних початкових витрат. Ця стаття роз",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/lizynh-dlya-fop-yak-vzyaty-avto-dlya-biznesu",
+  },
 };
 
 export default function BlogPost() {

@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році фізичні особи-підприємці (ФОП) в Україні мають можливість вибору з безлічі бухгалтерських програм, які спрощують процес ведення обліку та звітн",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/bukhhalters-ki-prohramy-dlya-fop-2026-ohlyad-ta-porivnyannya",
+  },
 };
 
 export default function BlogPost() {

@@ -18,6 +18,9 @@ export const metadata: Metadata = {
     description: "У 2026 році питання використання РРО (реєстраторів розрахункових операцій) залишається актуальним для фізичних осіб-підприємців (ФОП) в Україні. Це пов'яза",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/rro-dlya-fop-2026-komu-potriben-obov-yazkovo-ta-yaki-shtrafy",
+  },
 };
 
 export default function BlogPost() {

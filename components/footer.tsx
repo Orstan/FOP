@@ -19,20 +19,30 @@ export function Footer() {
           {/* Документи і Калькулятори в 2 колонки на мобільних */}
           <div className="grid grid-cols-2 gap-x-8 gap-y-6 w-full px-4 md:max-w-none md:grid-cols-4 md:gap-8 md:justify-items-center md:px-0">
             <div className="text-left pl-8 md:pl-0">
-              <h3 className="text-white dark:text-gray-200 font-semibold mb-3 text-sm md:text-base">Документи</h3>
+              <h3 className="text-white dark:text-gray-200 font-semibold mb-3 text-sm md:text-base">Документи (PDF)</h3>
               <ul className="space-y-2 text-xs md:text-sm">
                 <li><Link href="/documents/contract" className="hover:text-white dark:hover:text-gray-200 transition-colors">Договір послуг</Link></li>
-                <li><Link href="/documents/act" className="hover:text-white dark:hover:text-gray-200 transition-colors">Акт робіт</Link></li>
+                <li><Link href="/documents/act" className="hover:text-white dark:hover:text-gray-200 transition-colors">Акт виконаних робіт</Link></li>
                 <li><Link href="/documents/invoice" className="hover:text-white dark:hover:text-gray-200 transition-colors">Рахунок-фактура</Link></li>
+                <li><Link href="/documents/nda" className="hover:text-white dark:hover:text-gray-200 transition-colors">Договір NDA</Link></li>
+                <li><Link href="/documents/rent" className="hover:text-white dark:hover:text-gray-200 transition-colors">Договір оренди</Link></li>
+                <li><Link href="/documents/sale" className="hover:text-white dark:hover:text-gray-200 transition-colors">Купівля-продаж</Link></li>
+                <li><Link href="/documents/employment" className="hover:text-white dark:hover:text-gray-200 transition-colors">Трудовий договір</Link></li>
+                <li><Link href="/documents" className="text-blue-400 hover:text-blue-300 transition-colors">Всі 14 документів →</Link></li>
               </ul>
             </div>
             
             <div className="text-left">
-              <h3 className="text-white dark:text-gray-200 font-semibold mb-3 text-sm md:text-base">Калькулятори</h3>
+              <h3 className="text-white dark:text-gray-200 font-semibold mb-3 text-sm md:text-base">Калькулятори 2027</h3>
               <ul className="space-y-2 text-xs md:text-sm">
-                <li><Link href="/calculators/fop-tax" className="hover:text-white dark:hover:text-gray-200 transition-colors">Податки ФОП</Link></li>
-                <li><Link href="/calculators/esv" className="hover:text-white dark:hover:text-gray-200 transition-colors">ЄСВ</Link></li>
+                <li><Link href="/calculators/fop-tax" className="hover:text-white dark:hover:text-gray-200 transition-colors">Податки ФОП 2027</Link></li>
+                <li><Link href="/calculators/esv" className="hover:text-white dark:hover:text-gray-200 transition-colors">Калькулятор ЄСВ</Link></li>
+                <li><Link href="/calculators/salary" className="hover:text-white dark:hover:text-gray-200 transition-colors">Калькулятор зарплати</Link></li>
                 <li><Link href="/calculators/penalty" className="hover:text-white dark:hover:text-gray-200 transition-colors">Пеня та штрафи</Link></li>
+                <li><Link href="/calculators/vacation" className="hover:text-white dark:hover:text-gray-200 transition-colors">Відпускні</Link></li>
+                <li><Link href="/calculators/margin" className="hover:text-white dark:hover:text-gray-200 transition-colors">Маржа та націнка</Link></li>
+                <li><Link href="/calculators/customs" className="hover:text-white dark:hover:text-gray-200 transition-colors">Розмитнення авто</Link></li>
+                <li><Link href="/calculators" className="text-blue-400 hover:text-blue-300 transition-colors">Всі 10 калькуляторів →</Link></li>
               </ul>
             </div>
             

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Калькулятор Податків ФОП 2027 - Розрахунок Єдиного Податку, ВЗ та ЄСВ Онлайн",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Калькулятор податків ФОП 2027 (1, 2, 3 групи)"
+        description="Безкоштовний онлайн-калькулятор єдиного податку, військового збору та ЄСВ для ФОП 1, 2, 3 груп в Україні на 2027 та 2026 роки."
+        url="/calculators/fop-tax"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

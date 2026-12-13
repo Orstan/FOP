@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Франшиза стає все більш популярним способом ведення бізнесу для фізичних осіб-підприємців (ФОП) в Україні. Вона дозволяє підприємцям отримати готову бізнес",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/franshyza-dlya-fop-yak-vidkryty-biznes-za-franshyzoyu",
+  },
 };
 
 export default function BlogPost() {

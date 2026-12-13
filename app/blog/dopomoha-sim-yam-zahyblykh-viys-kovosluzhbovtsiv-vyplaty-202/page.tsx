@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році в Україні продовжуються виплати сім'ям загиблих військовослужбовців, що є важливою складовою соціальної підтримки. Ці компенсації мають на меті",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/dopomoha-sim-yam-zahyblykh-viys-kovosluzhbovtsiv-vyplaty-202",
+  },
 };
 
 export default function BlogPost() {

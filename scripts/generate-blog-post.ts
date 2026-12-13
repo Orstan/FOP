@@ -261,6 +261,10 @@ export const metadata: Metadata = {
     title: "${title}",
     description: "${description}",
     type: "article",
+    url: "/blog/${slug}",
+  },
+  alternates: {
+    canonical: "/blog/${slug}",
   },
 };
 

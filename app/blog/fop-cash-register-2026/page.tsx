@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     description: "Повний гайд: хто має встановлювати РРО, хто звільнений, штрафи та як зареєструвати касу онлайн",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/fop-cash-register-2026",
+  },
 };
 
 export default function FOPCashRegisterPage() {

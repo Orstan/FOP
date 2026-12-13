@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description: 'Все про поєднання підприємництва та найманої роботи: податки, звітність, нюанси',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/fop-and-salary",
+  },
 }
 
 export default function FopAndSalaryPage() {

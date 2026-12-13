@@ -12,7 +12,10 @@ export const metadata: Metadata = {
     description: 'Все про податкову звітність для ФОП: терміни, декларації, штрафи',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/fop-reporting-2026",
+  },
 }
 
 export default function FopReportingPage() {

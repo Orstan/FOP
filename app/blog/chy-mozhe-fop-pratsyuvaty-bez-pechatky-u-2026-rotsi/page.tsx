@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "В Україні питання наявності печатки для фізичних осіб-підприємців (ФОП) стало актуальним у зв\"язку з змінами в законодавстві. З 2026 року багато підприємці",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/chy-mozhe-fop-pratsyuvaty-bez-pechatky-u-2026-rotsi",
+  },
 };
 
 export default function BlogPost() {

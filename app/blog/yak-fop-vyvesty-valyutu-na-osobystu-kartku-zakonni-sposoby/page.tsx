@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Вивід валюти ФОП на особисту картку є важливим аспектом фінансової діяльності підприємців в Україні. У цій статті ми розглянемо законні способи зняття валю",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-vyvesty-valyutu-na-osobystu-kartku-zakonni-sposoby",
+  },
 };
 
 export default function BlogPost() {

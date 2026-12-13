@@ -9,7 +9,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Контакти - ФОП Помічник',
     description: 'Зв\'яжіться з нами для питань та пропозицій',
-  }
+  },
+  alternates: {
+    canonical: '/contact',
+  },
 }
 
 export default function ContactPage() {

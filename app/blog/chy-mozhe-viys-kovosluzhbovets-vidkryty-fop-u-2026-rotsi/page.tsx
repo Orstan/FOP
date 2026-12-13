@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Відкриття підприємницької діяльності для військовослужбовців в Україні є важливим питанням, особливо в умовах сучасних викликів. У 2026 році законодавство ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/chy-mozhe-viys-kovosluzhbovets-vidkryty-fop-u-2026-rotsi",
+  },
 };
 
 export default function BlogPost() {

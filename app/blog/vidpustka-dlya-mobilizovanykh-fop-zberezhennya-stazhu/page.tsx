@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "В умовах військового конфлікту в Україні, питання збереження робочого стажу для фізичних осіб-підприємців, які були мобілізовані, стало надзвичайно важливи",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/vidpustka-dlya-mobilizovanykh-fop-zberezhennya-stazhu",
+  },
 };
 
 export default function BlogPost() {

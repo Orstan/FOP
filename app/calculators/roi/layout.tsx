@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "ROI Калькулятор - Повернення Інвестицій Онлайн 2027",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="ROI Калькулятор (повернення інвестицій)"
+        description="Безкоштовний онлайн-калькулятор окупності інвестицій (ROI) для бізнесу та маркетингу."
+        url="/calculators/roi"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

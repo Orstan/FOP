@@ -9,6 +9,9 @@ export const metadata = {
   title: "Як відкрити ФОП через Дію за 10 хвилин у 2027 році | ФОП Помічник",
   description: "Покрокова інструкція з відкриття ФОП онлайн через додаток Дія. Швидко, безкоштовно і без черг в податковій.",
   keywords: "відкрити ФОП, Дія, електронні послуги, реєстрація підприємця, онлайн реєстрація ФОП",
+  alternates: {
+    canonical: "/blog/open-fop-diya",
+  },
 };
 
 export default function OpenFOPDiyaArticle() {

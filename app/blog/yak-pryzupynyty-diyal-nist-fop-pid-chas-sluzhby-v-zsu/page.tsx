@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Служба в Збройних Силах України (ЗСУ) є почесним обов&apos;язком для багатьох українців. Однак, для фізичних осіб-підприємців (ФОП) це може призвести до не",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-pryzupynyty-diyal-nist-fop-pid-chas-sluzhby-v-zsu",
+  },
 };
 
 export default function BlogPost() {

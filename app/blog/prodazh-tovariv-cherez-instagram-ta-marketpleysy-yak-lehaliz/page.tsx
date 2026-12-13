@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У сучасному світі багато фізичних осіб-підприємців (ФОП) переходять на продаж товарів через соціальні мережі, такі як Instagram, та маркетплейси. Це дозвол",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/prodazh-tovariv-cherez-instagram-ta-marketpleysy-yak-lehaliz",
+  },
 };
 
 export default function BlogPost() {

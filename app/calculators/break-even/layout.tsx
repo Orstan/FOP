@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ToolStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Break-Even Калькулятор - Точка Беззбитковості Онлайн 2027",
@@ -15,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <ToolStructuredData
+        name="Break-Even калькулятор точки беззбитковості"
+        description="Безкоштовний онлайн-калькулятор точки беззбитковості для планування продажів і бізнесу."
+        url="/calculators/break-even"
+        category="FinanceApplication"
+      />
+      {children}
+    </>
+  );
 }

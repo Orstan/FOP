@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році питання валютного контролю для фізичних осіб-підприємців (ФОП) в Україні стає ще більш актуальним. SWIFT-перекази, як одна з основних форм міжн",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/swift-perekazy-dlya-fop-valyutnyy-kontrol-2026",
+  },
 };
 
 export default function BlogPost() {

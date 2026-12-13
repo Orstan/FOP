@@ -19,6 +19,9 @@ export const metadata: Metadata = {
     description: "Детальний огляд Monobank для підприємців: переваги, тарифи, як відкрити рахунок",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/monobank-fop-2026",
+  },
 };
 
 export default function MonobankFOPPage() {

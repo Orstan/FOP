@@ -22,6 +22,9 @@ export const metadata: Metadata = {
     description: "Повний гайд з відкриття ФОП в Україні. Документи, вартість, групи оподаткування та онлайн реєстрація.",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-vidkryty-fop-2026",
+  },
 };
 
 export default function HowToOpenFOPPage() {

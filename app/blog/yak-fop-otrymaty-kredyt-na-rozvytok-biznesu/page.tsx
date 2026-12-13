@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Отримання кредиту для ФОП може стати суттєвим кроком у розвитку вашого бізнесу. В Україні існує безліч можливостей для бізнес-кредитування, які допоможуть ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-otrymaty-kredyt-na-rozvytok-biznesu",
+  },
 };
 
 export default function BlogPost() {

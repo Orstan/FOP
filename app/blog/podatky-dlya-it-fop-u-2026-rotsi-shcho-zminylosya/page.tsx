@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році українські фізичні особи-підприємці (ФОП), особливо в сфері інформаційних технологій, зіштовхнуться з новими змінами у податковому законодавств",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/podatky-dlya-it-fop-u-2026-rotsi-shcho-zminylosya",
+  },
 };
 
 export default function BlogPost() {

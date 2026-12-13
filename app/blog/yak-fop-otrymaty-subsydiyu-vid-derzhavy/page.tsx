@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "Субсидії для ФОП в Україні є важливим інструментом державної підтримки бізнесу. Вони допомагають підприємцям покривати витрати та розвивати свої справи, ос",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-otrymaty-subsydiyu-vid-derzhavy",
+  },
 };
 
 export default function BlogPost() {

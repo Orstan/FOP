@@ -8,6 +8,9 @@ export const metadata = {
   title: "Як легально працювати з Upwork та Fiverr у 2026 році | ФОП Помічник",
   description: "Повний гайд з оподаткування експорту послуг для українських фрілансерів. Upwork, Fiverr, Freelancer - правила роботи та сплати податків.",
   keywords: "Upwork податки, Fiverr ФОП, експорт послуг, фріланс Україна, оподаткування фрілансу",
+  alternates: {
+    canonical: "/blog/upwork-fiverr-2026",
+  },
 };
 
 export default function UpworkFiverrArticle() {

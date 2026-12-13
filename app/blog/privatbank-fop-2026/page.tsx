@@ -19,6 +19,9 @@ export const metadata: Metadata = {
     description: "Детальний огляд ПриватБанку для підприємців: переваги, тарифи, як відкрити рахунок",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/privatbank-fop-2026",
+  },
 };
 
 export default function PrivatBankFOPPage() {

@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     description: "Детальний розбір декретних виплат для підприємців: умови, розміри, як оформити, документи",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/fop-maternity-leave-2026",
+  },
 };
 
 export default function FOPMaternityLeavePage() {

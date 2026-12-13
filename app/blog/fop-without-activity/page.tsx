@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description: 'Детальний гайд про утримання неактивного ФОП та обов\'язкові платежі',
     type: 'article',
     publishedTime: '2026-01-08',
-  }
+  },
+  alternates: {
+    canonical: "/blog/fop-without-activity",
+  },
 }
 
 export default function FopWithoutActivityPage() {

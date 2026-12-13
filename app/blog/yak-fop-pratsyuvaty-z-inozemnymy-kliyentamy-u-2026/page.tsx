@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У сучасному світі, де міжнародний бізнес стає все більш доступним, ФОП (фізичні особи-підприємці) в Україні мають можливість працювати з іноземними клієнта",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/yak-fop-pratsyuvaty-z-inozemnymy-kliyentamy-u-2026",
+  },
 };
 
 export default function BlogPost() {

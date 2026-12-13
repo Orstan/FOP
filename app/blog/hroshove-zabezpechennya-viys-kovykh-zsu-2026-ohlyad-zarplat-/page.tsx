@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році грошове забезпечення військовослужбовців Збройних Сил України (ЗСУ) стає важливим аспектом для забезпечення стабільності та мотивації військови",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/hroshove-zabezpechennya-viys-kovykh-zsu-2026-ohlyad-zarplat-",
+  },
 };
 
 export default function BlogPost() {

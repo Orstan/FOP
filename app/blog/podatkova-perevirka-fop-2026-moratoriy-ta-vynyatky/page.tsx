@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році в Україні продовжується дія мораторію на податкові перевірки фізичних осіб-підприємців (ФОП). Це важливий аспект, який варто враховувати підпри",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/podatkova-perevirka-fop-2026-moratoriy-ta-vynyatky",
+  },
 };
 
 export default function BlogPost() {

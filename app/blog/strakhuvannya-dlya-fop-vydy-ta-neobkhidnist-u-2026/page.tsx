@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році страхування для фізичних осіб-підприємців (ФОП) в Україні стає дедалі важливішим аспектом ведення бізнесу. Різноманітність страхових продуктів ",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/strakhuvannya-dlya-fop-vydy-ta-neobkhidnist-u-2026",
+  },
 };
 
 export default function BlogPost() {

@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "Еквайринг для ФОП є важливою складовою успішного ведення бізнесу в інтернеті. Сучасні платіжні системи, такі як WayForPay, LiqPay та Mono, дозволяють підпр",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/ekvayrynh-dlya-internet-mahazynu-fop-wayforpay-liqpay-mono",
+  },
 };
 
 export default function BlogPost() {

@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     description: "У 2026 році в Україні заплановано введення нових податкових канікул для фізичних осіб-підприємців (ФОП). Ці зміни націлені на підтримку малого бізнесу та с",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/podatkovi-kanikuly-dlya-fop-2026-umovy-ta-perevahy",
+  },
 };
 
 export default function BlogPost() {

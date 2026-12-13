@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     description: "У 2026 році важливість правильного ведення первинної документації для фізичних осіб-підприємців (ФОП) в Україні зростає. Податкова служба приділяє особливу",
     type: "article",
   },
+  alternates: {
+    canonical: "/blog/pervynna-dokumentatsiya-fop-2026-shcho-pereviryaye-podatkova",
+  },
 };
 
 export default function BlogPost() {
