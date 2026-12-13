@@ -16,6 +16,10 @@ export const metadata: Metadata = {
     title: "Як відкрити ФОП у 2027 році через Дію: покрокова інструкція",
     description: "Відкриття фізичної особи-підприємця (ФОП) в Україні у 2027 році стало простішим завдяки новим цифровим рішенням, зокрема через платформу Дія. Ця стаття над",
     type: "article",
+    url: "/blog/yak-vidkryty-fop-u-2027-rotsi-cherez-diyu-pokrokova-instrukt",
+  },
+  alternates: {
+    canonical: "/blog/yak-vidkryty-fop-u-2027-rotsi-cherez-diyu-pokrokova-instrukt",
   },
 };
 
