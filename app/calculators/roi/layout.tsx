@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор ROI для оцінки ефективності інвестицій",
     url: "/calculators/roi",
   },
-  alternates: {
-    canonical: '/calculators/roi',
-  },
+  alternates: getBilingualAlternates("/calculators/roi", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

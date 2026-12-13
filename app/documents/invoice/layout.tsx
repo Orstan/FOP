@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 import { DocumentSeoFaq } from "@/components/document-seo-faq";
@@ -11,9 +12,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний онлайн-конструктор рахунків на оплату та інвойсів для українських підприємців",
     url: "/documents/invoice",
   },
-  alternates: {
-    canonical: "/documents/invoice",
-  },
+  alternates: getBilingualAlternates("/documents/invoice", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

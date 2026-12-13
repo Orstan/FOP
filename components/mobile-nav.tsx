@@ -8,8 +8,11 @@ import { useAIAssistantStore } from "@/lib/ai-assistant-store";
 
 export function MobileNav() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const pathname = usePathname();
+  const pathname = usePathname() || "/";
   const { openAssistant } = useAIAssistantStore();
+
+  const isRu = pathname === "/ru" || pathname.startsWith("/ru/");
+  const prefix = isRu ? "/ru" : "";
 
   const isActive = (path: string) => pathname === path || pathname.startsWith(path + "/");
 
@@ -29,12 +32,12 @@ export function MobileNav() {
           <div className="mx-4 mb-2 bg-white dark:bg-gray-900 rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-800 overflow-hidden">
             <div className="flex items-center justify-between px-5 pt-4 pb-2">
               <span className="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-wider">
-                Розділи сайту
+                {isRu ? "Разделы сайта" : "Розділи сайту"}
               </span>
               <button
                 onClick={() => setIsMenuOpen(false)}
                 className="p-1 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
-                aria-label="Закрити меню"
+                aria-label={isRu ? "Закрыть меню" : "Закрити меню"}
               >
                 <X className="h-4 w-4 text-gray-500" />
               </button>
@@ -48,9 +51,9 @@ export function MobileNav() {
                 className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-950/40 dark:to-indigo-950/40 text-blue-600 dark:text-blue-400 font-semibold text-sm transition-all"
               >
                 <Sparkles className="h-4 w-4 text-amber-500 animate-pulse" />
-                <span>AI-Помічник ФОП 2026</span>
+                <span>{isRu ? "AI-Помощник ФОП 2027" : "AI-Помічник ФОП 2027"}</span>
                 <span className="ml-auto text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-blue-600 text-white">
-                  ШІ
+                  {isRu ? "ИИ" : "ШІ"}
                 </span>
               </button>
               <Link
@@ -63,7 +66,7 @@ export function MobileNav() {
                 }`}
               >
                 <MapPin className="h-4 w-4" />
-                <span>Міста України</span>
+                <span>{isRu ? "Города Украины" : "Міста України"}</span>
               </Link>
               <Link
                 href="/sponsors"
@@ -75,7 +78,7 @@ export function MobileNav() {
                 }`}
               >
                 <Heart className="h-4 w-4" />
-                <span>Меценати</span>
+                <span>{isRu ? "Меценаты" : "Меценати"}</span>
               </Link>
               <Link
                 href="/contact"
@@ -87,7 +90,7 @@ export function MobileNav() {
                 }`}
               >
                 <Phone className="h-4 w-4" />
-                <span>Контакти</span>
+                <span>{isRu ? "Контакты" : "Контакти"}</span>
               </Link>
               <Link
                 href="/about"
@@ -99,7 +102,7 @@ export function MobileNav() {
                 }`}
               >
                 <Info className="h-4 w-4" />
-                <span>Про нас</span>
+                <span>{isRu ? "О нас" : "Про нас"}</span>
               </Link>
             </nav>
           </div>
@@ -112,27 +115,29 @@ export function MobileNav() {
           <nav className="grid grid-cols-5 w-full items-end px-1 py-1.5 min-h-[58px] relative">
             {/* Документи */}
             <Link
-              href="/documents"
+              href={`${prefix}/documents`}
               className={`flex flex-col items-center justify-center gap-1 py-1 w-full transition-all ${
-                isActive("/documents")
+                isActive(`${prefix}/documents`)
                   ? "text-blue-600 dark:text-blue-400 font-semibold"
                   : "text-gray-500 dark:text-gray-400 active:text-blue-600"
               }`}
             >
-              <FileText className={`h-5 w-5 ${isActive("/documents") ? "stroke-[2.5]" : ""}`} />
-              <span className="text-[10px] font-medium leading-none whitespace-nowrap tracking-tight">Документи</span>
+              <FileText className={`h-5 w-5 ${isActive(`${prefix}/documents`) ? "stroke-[2.5]" : ""}`} />
+              <span className="text-[10px] font-medium leading-none whitespace-nowrap tracking-tight">
+                {isRu ? "Документы" : "Документи"}
+              </span>
             </Link>
 
             {/* Блог */}
             <Link
-              href="/blog"
+              href={`${prefix}/blog`}
               className={`flex flex-col items-center justify-center gap-1 py-1 w-full transition-all ${
-                isActive("/blog")
+                isActive(`${prefix}/blog`)
                   ? "text-blue-600 dark:text-blue-400 font-semibold"
                   : "text-gray-500 dark:text-gray-400 active:text-blue-600"
               }`}
             >
-              <BookOpen className={`h-5 w-5 ${isActive("/blog") ? "stroke-[2.5]" : ""}`} />
+              <BookOpen className={`h-5 w-5 ${isActive(`${prefix}/blog`) ? "stroke-[2.5]" : ""}`} />
               <span className="text-[10px] font-medium leading-none whitespace-nowrap tracking-tight">Блог</span>
             </Link>
 
@@ -141,7 +146,7 @@ export function MobileNav() {
               <button
                 onClick={() => openAssistant()}
                 className="relative -top-3 flex items-center justify-center group cursor-pointer"
-                aria-label="AI-Помічник"
+                aria-label={isRu ? "AI-Помощник" : "AI-Помічник"}
               >
                 <div className="w-12 h-12 rounded-full bg-gradient-to-tr from-blue-600 via-indigo-600 to-purple-600 text-white flex items-center justify-center shadow-lg shadow-indigo-500/35 border-[2.5px] border-white dark:border-gray-950 group-active:scale-95 transition-transform">
                   <Sparkles className="h-6 w-6 text-amber-300 animate-pulse" />
@@ -151,15 +156,17 @@ export function MobileNav() {
 
             {/* Калькулятори */}
             <Link
-              href="/calculators"
+              href={`${prefix}/calculators`}
               className={`flex flex-col items-center justify-center gap-1 py-1 w-full transition-all ${
-                isActive("/calculators")
+                isActive(`${prefix}/calculators`)
                   ? "text-blue-600 dark:text-blue-400 font-semibold"
                   : "text-gray-500 dark:text-gray-400 active:text-blue-600"
               }`}
             >
-              <Calculator className={`h-5 w-5 ${isActive("/calculators") ? "stroke-[2.5]" : ""}`} />
-              <span className="text-[10px] font-medium leading-none whitespace-nowrap tracking-tight">Калькулятори</span>
+              <Calculator className={`h-5 w-5 ${isActive(`${prefix}/calculators`) ? "stroke-[2.5]" : ""}`} />
+              <span className="text-[10px] font-medium leading-none whitespace-nowrap tracking-tight">
+                {isRu ? "Калькуляторы" : "Калькулятори"}
+              </span>
             </Link>
 
             {/* Меню (гамбургер) */}

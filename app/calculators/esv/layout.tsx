@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор мінімального та максимального ЄСВ для ФОП у 2027 році",
     url: "/calculators/esv",
   },
-  alternates: {
-    canonical: '/calculators/esv',
-  },
+  alternates: getBilingualAlternates("/calculators/esv", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор грошового потоку та рентабельності бізнесу",
     url: "/calculators/cash-flow",
   },
-  alternates: {
-    canonical: '/calculators/cash-flow',
-  },
+  alternates: getBilingualAlternates("/calculators/cash-flow", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

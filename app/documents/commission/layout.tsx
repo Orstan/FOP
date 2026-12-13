@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 import { DocumentSeoFaq } from "@/components/document-seo-faq";
@@ -11,9 +12,7 @@ export const metadata: Metadata = {
     description: "Створіть договір комісії для посередницької торгівлі та дропшипінгу онлайн безкоштовно",
     url: "/documents/commission",
   },
-  alternates: {
-    canonical: "/documents/commission",
-  },
+  alternates: getBilingualAlternates("/documents/commission", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

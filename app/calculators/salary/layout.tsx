@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор зарплати з ПДФО, військовим збором 5% та ЄСВ",
     url: "/calculators/salary",
   },
-  alternates: {
-    canonical: '/calculators/salary',
-  },
+  alternates: getBilingualAlternates("/calculators/salary", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

@@ -4,7 +4,8 @@ export function ArticleStructuredData({
   datePublished, 
   dateModified,
   authorName = "ФОП Помічник",
-  image = "https://www.fop-help.com/og-image.png"
+  image = "https://www.fop-help.com/og-image.png",
+  inLanguage = "uk-UA",
 }: {
   title: string;
   description: string;
@@ -12,6 +13,7 @@ export function ArticleStructuredData({
   dateModified?: string;
   authorName?: string;
   image?: string;
+  inLanguage?: string;
 }) {
   const structuredData = {
     "@context": "https://schema.org",
@@ -19,7 +21,7 @@ export function ArticleStructuredData({
     "headline": title,
     "description": description,
     "image": image,
-    "inLanguage": "uk-UA",
+    "inLanguage": inLanguage,
     "datePublished": datePublished,
     "dateModified": dateModified || datePublished,
     "author": {
@@ -185,11 +187,13 @@ export function ToolStructuredData({
   description,
   url,
   category = "BusinessApplication",
+  inLanguage = "uk-UA",
 }: {
   name: string;
   description: string;
   url: string;
   category?: string;
+  inLanguage?: string;
 }) {
   const structuredData = {
     "@context": "https://schema.org",
@@ -199,7 +203,7 @@ export function ToolStructuredData({
     "url": `https://www.fop-help.com${url}`,
     "applicationCategory": category,
     "operatingSystem": "Any",
-    "inLanguage": "uk-UA",
+    "inLanguage": inLanguage,
     "isAccessibleForFree": true,
     "offers": {
       "@type": "Offer",

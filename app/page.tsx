@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { FileText, Calculator, BookOpen, ArrowRight, Download, Sparkles } from "lucide-react";
@@ -9,9 +10,7 @@ import { DonationWidget } from "@/components/donation-widget";
 import { AIHeroButton, AICardButton } from "@/components/ai/ai-hero-button";
 
 export const metadata: Metadata = {
-  alternates: {
-    canonical: "/",
-  },
+  alternates: getBilingualAlternates("/", "uk"),
 };
 
 export default function Home() {

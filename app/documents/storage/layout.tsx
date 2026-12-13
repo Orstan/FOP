@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 import { DocumentSeoFaq } from "@/components/document-seo-faq";
@@ -11,9 +12,7 @@ export const metadata: Metadata = {
     description: "Створіть договір складського або відповідального зберігання товару онлайн безкоштовно",
     url: "/documents/storage",
   },
-  alternates: {
-    canonical: "/documents/storage",
-  },
+  alternates: getBilingualAlternates("/documents/storage", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

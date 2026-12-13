@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор податкової та договірної пені за актуальною обліковою ставкою НБУ",
     url: "/calculators/penalty",
   },
-  alternates: {
-    canonical: '/calculators/penalty',
-  },
+  alternates: getBilingualAlternates("/calculators/penalty", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

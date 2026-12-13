@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import Link from "next/link";
 import { Metadata } from "next";
 import { Shield, ArrowLeft, ArrowRight, Calculator } from "lucide-react";
@@ -15,9 +16,7 @@ export const metadata: Metadata = {
     type: "article",
     publishedTime: "2026-12-09",
   },
-  alternates: {
-    canonical: "/blog/military-tax-fop-2027",
-  },
+  alternates: getBilingualAlternates("/blog/military-tax-fop-2027", "uk"),
 };
 
 export default function MilitaryTaxFOP2027Page() {

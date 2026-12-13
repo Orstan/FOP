@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Metadata } from "next";
 import { BlogList } from "@/components/blog-list";
@@ -11,9 +12,7 @@ export const metadata: Metadata = {
     description: "Актуальні статті, інструкції та поради для успішного ведення бізнесу в Україні",
     url: "/blog",
   },
-  alternates: {
-    canonical: '/blog',
-  },
+  alternates: getBilingualAlternates("/blog", "uk"),
 };
 
 export default function BlogPage() {

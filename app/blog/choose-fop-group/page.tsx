@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { Calculator, FileText, ArrowLeft } from 'lucide-react'
@@ -12,9 +13,7 @@ export const metadata: Metadata = {
     type: 'article',
     publishedTime: '2026-01-08',
   },
-  alternates: {
-    canonical: "/blog/choose-fop-group",
-  },
+  alternates: getBilingualAlternates("/blog/choose-fop-group", "uk"),
 }
 
 export default function ChooseFopGroupPage() {

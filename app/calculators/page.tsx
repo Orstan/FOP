@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import Link from "next/link";
 import { Calculator, TrendingUp, AlertCircle, Calendar, Wallet, PieChart, DollarSign, Target, BarChart, Car } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -14,9 +15,7 @@ export const metadata: Metadata = {
     description: "Безкоштовні калькулятори податків, зарплати, маржі, ROI, cash flow, розмитнення авто для українських підприємців",
     url: "/calculators",
   },
-  alternates: {
-    canonical: '/calculators',
-  },
+  alternates: getBilingualAlternates("/calculators", "uk"),
 };
 
 export default function CalculatorsPage() {

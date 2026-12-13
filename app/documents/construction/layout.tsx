@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 import { DocumentSeoFaq } from "@/components/document-seo-faq";
@@ -11,9 +12,7 @@ export const metadata: Metadata = {
     description: "Створіть договір на будівельні чи ремонтні роботи онлайн за 2 хвилини",
     url: "/documents/construction",
   },
-  alternates: {
-    canonical: "/documents/construction",
-  },
+  alternates: getBilingualAlternates("/documents/construction", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

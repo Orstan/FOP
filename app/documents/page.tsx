@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import Link from "next/link";
 import { FileText, Download, FileSignature, Receipt, Home, ShoppingCart, Hammer, Briefcase, HandCoins, ShoppingBag, ShieldCheck, Building2, Award, Truck, Package } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -14,9 +15,7 @@ export const metadata: Metadata = {
     description: "Безкоштовне створення професійних документів для підприємців за 2 хвилини",
     url: "/documents",
   },
-  alternates: {
-    canonical: '/documents',
-  },
+  alternates: getBilingualAlternates("/documents", "uk"),
 };
 
 export default function DocumentsPage() {

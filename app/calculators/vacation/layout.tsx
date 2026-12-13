@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор відпускних виплат з урахуванням актуальних податків 2027 року",
     url: "/calculators/vacation",
   },
-  alternates: {
-    canonical: '/calculators/vacation',
-  },
+  alternates: getBilingualAlternates("/calculators/vacation", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

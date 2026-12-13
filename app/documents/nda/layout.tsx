@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 import { DocumentSeoFaq } from "@/components/document-seo-faq";
@@ -11,9 +12,7 @@ export const metadata: Metadata = {
     description: "Захистіть комерційну таємницю за допомогою юридично перевіреного шаблону NDA для України",
     url: "/documents/nda",
   },
-  alternates: {
-    canonical: "/documents/nda",
-  },
+  alternates: getBilingualAlternates("/documents/nda", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

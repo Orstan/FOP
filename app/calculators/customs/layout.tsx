@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор вартості розмитнення автомобіля в Україні",
     url: "/calculators/customs",
   },
-  alternates: {
-    canonical: '/calculators/customs',
-  },
+  alternates: getBilingualAlternates("/calculators/customs", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     description: "Безкоштовний калькулятор для розрахунку Єдиного податку, Військового збору та ЄСВ для всіх груп ФОП на 2027 рік",
     url: "/calculators/fop-tax",
   },
-  alternates: {
-    canonical: '/calculators/fop-tax',
-  },
+  alternates: getBilingualAlternates("/calculators/fop-tax", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { getAllCitySlugs } from '@/lib/cities-data'
 import { getAllServiceSlugs } from '@/lib/services-data'
+import { BILINGUAL_CALCULATOR_SLUGS, BILINGUAL_DOCUMENT_SLUGS, BILINGUAL_BLOG_SLUGS } from '@/lib/i18n-routes'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.fop-help.com'
@@ -221,11 +222,58 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
+  // Російськомовна версія (/ru) — головна, 10 калькуляторів, 14 договорів, блог + 6 ключових статей 2027
+  const ruPages: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/ru`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/ru/calculators`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    ...BILINGUAL_CALCULATOR_SLUGS.map((slug) => ({
+      url: `${baseUrl}/ru/calculators/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    })),
+    {
+      url: `${baseUrl}/ru/documents`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    ...BILINGUAL_DOCUMENT_SLUGS.map((slug) => ({
+      url: `${baseUrl}/ru/documents/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    })),
+    {
+      url: `${baseUrl}/ru/blog`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    ...BILINGUAL_BLOG_SLUGS.map((slug) => ({
+      url: `${baseUrl}/ru/blog/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+    })),
+  ]
+
   return [
     ...staticPages,
     ...calculators,
     ...documents,
     ...blogPosts,
+    ...ruPages,
     ...cities,
     ...cityServices,
   ]

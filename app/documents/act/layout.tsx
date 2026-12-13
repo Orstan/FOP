@@ -1,3 +1,4 @@
+import { getBilingualAlternates } from "@/lib/i18n-routes";
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
 import { DocumentSeoFaq } from "@/components/document-seo-faq";
@@ -11,9 +12,7 @@ export const metadata: Metadata = {
     description: "Створіть та завантажте юридично коректний акт приймання-передачі виконаних робіт або наданих послуг за 1 хвилину",
     url: "/documents/act",
   },
-  alternates: {
-    canonical: "/documents/act",
-  },
+  alternates: getBilingualAlternates("/documents/act", "uk"),
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
