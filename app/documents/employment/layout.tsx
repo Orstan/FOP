@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
+import { DocumentSeoFaq } from "@/components/document-seo-faq";
 
 export const metadata: Metadata = {
   title: "Трудовий Договір ФОП із Працівником - Безкоштовний Конструктор PDF 2027",
@@ -24,6 +25,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         url="/documents/employment"
       />
       {children}
+      <DocumentSeoFaq slug="employment" />
     </>
   );
 }

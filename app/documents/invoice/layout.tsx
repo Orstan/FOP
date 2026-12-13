@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
+import { DocumentSeoFaq } from "@/components/document-seo-faq";
 
 export const metadata: Metadata = {
   title: "Рахунок-Фактура (Invoice) для ФОП - Безкоштовний Генератор PDF 2027",
@@ -24,6 +25,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         url="/documents/invoice"
       />
       {children}
+      <DocumentSeoFaq slug="invoice" />
     </>
   );
 }

@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { ToolStructuredData } from "@/components/structured-data";
+import { DocumentSeoFaq } from "@/components/document-seo-faq";
 
 export const metadata: Metadata = {
   title: "Договір Комерційної Оренди (Офіс, Склад, Магазин) - Конструктор PDF 2027",
@@ -24,6 +25,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         url="/documents/commercial-rent"
       />
       {children}
+      <DocumentSeoFaq slug="commercial-rent" />
     </>
   );
 }
