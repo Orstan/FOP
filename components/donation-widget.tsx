@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Heart, Coffee, Sparkles, ShieldCheck, Award, ArrowRight, CheckCircle2 } from "lucide-react";
@@ -13,34 +13,7 @@ export function DonationWidget() {
   const isRu = pathname === "/ru" || pathname.startsWith("/ru/");
   const prefix = isRu ? "/ru" : "";
 
-  const [raised, setRaised] = useState<number | null>(null);
   const [selectedAmount, setSelectedAmount] = useState<number | null>(150);
-  const goal = 25000;
-  const progress = raised !== null ? Math.min((raised / goal) * 100, 100) : 0;
-
-  useEffect(() => {
-    let active = true;
-    const fetchJarBalance = async () => {
-      try {
-        const response = await fetch("/api/jar-balance");
-        if (response.ok && active) {
-          const data = await response.json();
-          if (typeof data.balance === "number") {
-            setRaised(data.balance);
-          }
-        }
-      } catch {
-        // Не показуємо зламаний стан, якщо API Monobank тимчасово недоступний
-      }
-    };
-
-    fetchJarBalance();
-    const interval = setInterval(fetchJarBalance, 65 * 1000);
-    return () => {
-      active = false;
-      clearInterval(interval);
-    };
-  }, []);
 
   const tiers = isRu
     ? [
@@ -65,7 +38,7 @@ export function DonationWidget() {
       <div className="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-blue-400/15 dark:bg-blue-500/10 blur-3xl" />
 
       <div className="relative grid lg:grid-cols-12 gap-8 items-center">
-        {/* Ліва колонка: цінність, вибір суми, прогрес і кнопка */}
+        {/* Ліва колонка: цінність, вибір суми і кнопка */}
         <div className="lg:col-span-8 space-y-6">
           <div className="space-y-3">
             <div className="inline-flex items-center gap-2 rounded-full bg-indigo-100/90 dark:bg-indigo-900/50 border border-indigo-200 dark:border-indigo-800 px-3.5 py-1 text-xs font-semibold text-indigo-700 dark:text-indigo-300">
@@ -126,38 +99,6 @@ export function DonationWidget() {
               );
             })}
           </div>
-
-          {/* Живий прогрес-бар (показується лише коли є реальна сума з Monobank) */}
-          {raised !== null && (
-            <div className="rounded-2xl bg-white/80 dark:bg-gray-950/50 border border-gray-200/80 dark:border-gray-800 p-4">
-              <div className="flex items-center justify-between text-xs sm:text-sm mb-2">
-                <span className="font-medium text-gray-700 dark:text-gray-300">
-                  {isRu ? "Сбор на AI-серверы и развитие 2027:" : "Збір на AI-сервери та розвиток 2027:"}
-                </span>
-                <span className="font-bold text-indigo-600 dark:text-indigo-400">
-                  {progress.toFixed(0)}%
-                </span>
-              </div>
-              <div className="w-full bg-gray-200 dark:bg-gray-800 rounded-full h-3 overflow-hidden">
-                <div
-                  className="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 h-full rounded-full transition-all duration-700"
-                  style={{ width: `${Math.max(progress, 4)}%` }}
-                />
-              </div>
-              <div className="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 mt-2">
-                <span>
-                  {isRu ? "Собрано:" : "Зібрано:"}{" "}
-                  <strong className="text-gray-900 dark:text-gray-100">
-                    {raised.toLocaleString(isRu ? "ru-RU" : "uk-UA")} грн
-                  </strong>
-                </span>
-                <span>
-                  {isRu ? "Цель:" : "Ціль:"}{" "}
-                  <strong>{goal.toLocaleString(isRu ? "ru-RU" : "uk-UA")} грн</strong>
-                </span>
-              </div>
-            </div>
-          )}
 
           {/* Головна CTA-кнопка + довільна сума */}
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
