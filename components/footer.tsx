@@ -78,8 +78,9 @@ export function Footer() {
               </h3>
               <ul className="space-y-2 text-xs md:text-sm">
                 <li><Link href={`${prefix}/blog`} className="hover:text-white dark:hover:text-gray-200 transition-colors">Блог</Link></li>
-                <li><Link href="/about" className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'О нас' : 'Про нас'}</Link></li>
-                <li><Link href="/contact" className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'Контакты' : 'Контакти'}</Link></li>
+                <li><Link href={`${prefix}/about`} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'О нас' : 'Про нас'}</Link></li>
+                <li><Link href={`${prefix}/contact`} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'Контакты' : 'Контакти'}</Link></li>
+                <li><Link href={`${prefix}/sponsors`} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? 'Доска почета' : 'Дошка пошани'}</Link></li>
                 <li><Link href={isRu ? '/' : '/ru'} className="hover:text-white dark:hover:text-gray-200 transition-colors">{isRu ? '🇺🇦 Українська версія' : 'Русская версия (RU)'}</Link></li>
               </ul>
             </div>

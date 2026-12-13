@@ -39,6 +39,9 @@ export const BILINGUAL_BLOG_SLUGS = [
 
 export const BILINGUAL_UK_PATHS = new Set<string>([
   "/",
+  "/about",
+  "/contact",
+  "/sponsors",
   "/calculators",
   ...BILINGUAL_CALCULATOR_SLUGS.map((s) => `/calculators/${s}`),
   "/documents",

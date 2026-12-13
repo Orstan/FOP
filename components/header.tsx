@@ -63,13 +63,13 @@ export function Header() {
             Блог
           </Link>
           <Link
-            href="/contact"
+            href={`${prefix}/contact`}
             className="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors whitespace-nowrap"
           >
             {isRu ? "Контакты" : "Контакти"}
           </Link>
           <Link
-            href="/sponsors"
+            href={`${prefix}/sponsors`}
             className="text-sm font-medium text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 transition-colors whitespace-nowrap"
           >
             {isRu ? "💎 Меценаты" : "💎 Меценати"}

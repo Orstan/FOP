@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import {
   Sparkles,
   X,
@@ -61,8 +62,44 @@ const QUICK_PROMPTS = [
   },
 ];
 
+const QUICK_PROMPTS_RU = [
+  {
+    icon: '📊',
+    label: 'Налоги 3 группы 2027',
+    query: 'Рассчитай налоги и ЕСВ для ФОП 3 группы в Украине в 2027 году при доходе 100 000 грн в месяц.',
+  },
+  {
+    icon: '📄',
+    label: 'Договор услуг',
+    query: 'Какие обязательные пункты должны быть в договоре оказания услуг для ФОП Украины и как его создать?',
+  },
+  {
+    icon: '💳',
+    label: 'Нужен ли РРО/ПРРО?',
+    query: 'Нужен ли мне кассовый аппарат (РРО или ПРРО), если клиенты платят по реквизитам IBAN и через сайт?',
+  },
+  {
+    icon: '⚡',
+    label: 'Открытие ФОП в Дие',
+    query: 'Как пошагово открыть ФОП онлайн через Дию в 2027 году и какую группу лучше выбрать?',
+  },
+  {
+    icon: '🌐',
+    label: 'ВЭД и валюта для IT',
+    query: 'Как ФОП 3 группы легально получать валюту от иностранных заказчиков (Upwork, Payoneer) и нужен ли акт?',
+  },
+  {
+    icon: '💰',
+    label: 'Размер и сроки ЕСВ',
+    query: 'Сколько составляет ЕСВ в 2027 году за месяц и квартал, и в какие сроки его нужно уплачивать?',
+  },
+];
+
 export function AIAssistantDrawer() {
   const { isOpen, closeAssistant, initialQuery, setInitialQuery } = useAIAssistantStore();
+  const pathname = usePathname() || '/';
+  const isRu = pathname === '/ru' || pathname.startsWith('/ru/');
+  const quickPrompts = isRu ? QUICK_PROMPTS_RU : QUICK_PROMPTS;
 
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState('');
@@ -417,14 +454,14 @@ export function AIAssistantDrawer() {
               <div>
                 <div className="flex items-center gap-1.5">
                   <h3 className="font-bold text-sm sm:text-base tracking-tight text-white leading-tight">
-                    AI-Помічник ФОП
+                    {isRu ? 'AI-Помощник ФОП' : 'AI-Помічник ФОП'}
                   </h3>
                   <span className="text-[9px] sm:text-[10px] bg-white/20 uppercase font-bold tracking-wider px-1.5 py-0.5 rounded-full text-white">
-                    2026
+                    2027
                   </span>
                 </div>
                 <p className="text-[11px] sm:text-xs text-blue-100/90 font-medium leading-tight mt-0.5">
-                  Юридично-податковий консультант
+                  {isRu ? 'Юридически-налоговый консультант' : 'Юридично-податковий консультант'}
                 </p>
               </div>
             </div>
@@ -459,19 +496,21 @@ export function AIAssistantDrawer() {
                   <Sparkles className="w-7 h-7 sm:w-8 sm:h-8 text-amber-300 animate-pulse" />
                 </div>
                 <h4 className="font-bold text-gray-900 dark:text-gray-100 text-base sm:text-lg mb-1">
-                  Вітаю! Чим можу допомогти?
+                  {isRu ? 'Здравствуйте! Чем могу помочь?' : 'Вітаю! Чим можу допомогти?'}
                 </h4>
                 <p className="text-xs text-gray-600 dark:text-gray-400 max-w-xs mx-auto leading-relaxed mb-5 px-2">
-                  Запитуйте про ставки податків 2026, ЄСВ, вибір групи ФОП, РРО, інвойси або складання договорів.
+                  {isRu
+                    ? 'Спрашивайте о ставках налогов 2027, ЕСВ, выборе группы ФОП, РРО, инвойсах или составлении договоров.'
+                    : 'Запитуйте про ставки податків 2027, ЄСВ, вибір групи ФОП, РРО, інвойси або складання договорів.'}
                 </p>
 
                 {/* Швидкі запитання (компактна сітка) */}
                 <div className="text-left">
                   <span className="text-[10px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-wider px-1 block mb-2">
-                    Популярні запитання:
+                    {isRu ? 'Популярные вопросы:' : 'Популярні запитання:'}
                   </span>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                    {QUICK_PROMPTS.map((item, idx) => (
+                    {quickPrompts.map((item, idx) => (
                       <button
                         key={idx}
                         onClick={() => handleSendMessage(item.query)}
@@ -560,7 +599,7 @@ export function AIAssistantDrawer() {
                 <div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl rounded-tl-none px-3.5 py-2.5 shadow-xs flex items-center gap-2">
                   <Loader2 className="w-3.5 h-3.5 animate-spin text-blue-600 dark:text-blue-400" />
                   <span className="text-xs text-gray-500 dark:text-gray-400 font-medium">
-                    AI аналізує законодавство...
+                    {isRu ? 'AI анализирует законодательство...' : 'AI аналізує законодавство...'}
                   </span>
                 </div>
               </div>
@@ -607,7 +646,7 @@ export function AIAssistantDrawer() {
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Запитайте що завгодно про ФОП 2026..."
+                placeholder={isRu ? 'Спросите что угодно о ФОП 2027...' : 'Запитайте що завгодно про ФОП 2027...'}
                 disabled={isLoading}
                 className="flex-1 bg-gray-100 dark:bg-gray-800 border-none rounded-xl px-3.5 py-2 sm:py-2.5 text-base sm:text-sm text-gray-900 dark:text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all disabled:opacity-50"
               />
@@ -625,7 +664,7 @@ export function AIAssistantDrawer() {
             <div className="mt-1.5 text-center">
               <span className="text-[10px] text-gray-400 dark:text-gray-500 flex items-center justify-center gap-1">
                 <ShieldCheck className="w-3 h-3 text-green-500 shrink-0" />
-                Експертна база законодавства та податків України 2026
+                {isRu ? 'Экспертная база законодательства и налогов Украины 2027' : 'Експертна база законодавства та податків України 2027'}
               </span>
             </div>
           </div>

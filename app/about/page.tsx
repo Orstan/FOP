@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import { Target, Heart, Users, Zap, Shield, TrendingUp } from 'lucide-react'
 import { ThemeToggle } from '@/components/theme-toggle'
+import { getBilingualAlternates } from '@/lib/i18n-routes'
 
 export const metadata: Metadata = {
   title: 'Про нас - ФОП Помічник',
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     title: 'Про ФОП Помічник - місія та цінності',
     description: 'Наша мета - зробити ведення бізнесу в Україні простим та доступним для кожного',
   },
-  alternates: {
-    canonical: '/about',
-  },
+  alternates: getBilingualAlternates('/about', 'uk'),
 }
 
 export default function AboutPage() {

@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import { Mail, MessageSquare, Send } from 'lucide-react'
 import { ThemeToggle } from '@/components/theme-toggle'
+import { getBilingualAlternates } from '@/lib/i18n-routes'
 
 export const metadata: Metadata = {
   title: 'Контакти - ФОП Помічник',
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
     title: 'Контакти - ФОП Помічник',
     description: 'Зв\'яжіться з нами для питань та пропозицій',
   },
-  alternates: {
-    canonical: '/contact',
-  },
+  alternates: getBilingualAlternates('/contact', 'uk'),
 }
 
 export default function ContactPage() {

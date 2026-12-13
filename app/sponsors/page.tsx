@@ -5,6 +5,7 @@ import { Heart, Trophy, Star } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { DonationWidget } from "@/components/donation-widget";
 
 export default function SponsorsPage() {
   const sponsors = [
@@ -137,47 +138,10 @@ export default function SponsorsPage() {
         </div>
 
         {/* Як стати меценатом */}
-        <Card className="dark:bg-gray-900 bg-gradient-to-r from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20 border-2 border-purple-200 dark:border-purple-800">
-          <CardHeader>
-            <CardTitle className="text-center">Стати меценатом</CardTitle>
-          </CardHeader>
-          <CardContent className="text-center space-y-4">
-            <p className="text-gray-600 dark:text-gray-400">
-              Підтримайте проект та отримайте безкоштовну згадку вашого імені або бренду на головній сторінці
-            </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
-              <div>
-                <div className="font-bold text-2xl text-purple-600 dark:text-purple-400">100+</div>
-                <div className="text-gray-600 dark:text-gray-400">Бронза</div>
-              </div>
-              <div>
-                <div className="font-bold text-2xl text-gray-600 dark:text-gray-400">200+</div>
-                <div className="text-gray-600 dark:text-gray-400">Срібло</div>
-              </div>
-              <div>
-                <div className="font-bold text-2xl text-yellow-600 dark:text-yellow-400">500+</div>
-                <div className="text-gray-600 dark:text-gray-400">Золото</div>
-              </div>
-              <div>
-                <div className="font-bold text-2xl text-purple-600 dark:text-purple-400">1000+</div>
-                <div className="text-gray-600 dark:text-gray-400">Платина</div>
-              </div>
-            </div>
-            <Button 
-              asChild 
-              className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white"
-              size="lg"
-            >
-              <a href="https://send.monobank.ua/jar/9Ewef621zA" target="_blank" rel="noopener noreferrer">
-                <Heart className="mr-2 h-5 w-5" />
-                Підтримати проект
-              </a>
-            </Button>
-            <p className="text-xs text-gray-500 dark:text-gray-400">
-              Після донату напишіть нам на пошту з деталями для розміщення
-            </p>
-          </CardContent>
-        </Card>
+        <DonationWidget />
+        <p className="text-center text-xs text-gray-500 dark:text-gray-400 mt-4">
+          Після донату від 500 грн напишіть нам на support@fop-help.com або в Telegram @fophelp — додамо ваш бренд на Дошку пошани протягом 24 годин.
+        </p>
       </main>
     </div>
   );

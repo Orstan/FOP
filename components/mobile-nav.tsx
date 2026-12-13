@@ -69,10 +69,10 @@ export function MobileNav() {
                 <span>{isRu ? "Города Украины" : "Міста України"}</span>
               </Link>
               <Link
-                href="/sponsors"
+                href={`${prefix}/sponsors`}
                 onClick={() => setIsMenuOpen(false)}
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-all ${
-                  isActive("/sponsors")
+                  isActive(`${prefix}/sponsors`)
                     ? "bg-purple-50 dark:bg-purple-950/40 text-purple-600 dark:text-purple-400 font-semibold"
                     : "text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"
                 }`}
@@ -81,10 +81,10 @@ export function MobileNav() {
                 <span>{isRu ? "Меценаты" : "Меценати"}</span>
               </Link>
               <Link
-                href="/contact"
+                href={`${prefix}/contact`}
                 onClick={() => setIsMenuOpen(false)}
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-all ${
-                  isActive("/contact")
+                  isActive(`${prefix}/contact`)
                     ? "bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 font-semibold"
                     : "text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"
                 }`}
@@ -93,10 +93,10 @@ export function MobileNav() {
                 <span>{isRu ? "Контакты" : "Контакти"}</span>
               </Link>
               <Link
-                href="/about"
+                href={`${prefix}/about`}
                 onClick={() => setIsMenuOpen(false)}
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-all ${
-                  isActive("/about")
+                  isActive(`${prefix}/about`)
                     ? "bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 font-semibold"
                     : "text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"
                 }`}
