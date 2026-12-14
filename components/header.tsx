@@ -78,7 +78,9 @@ export function Header() {
 
         {/* Праві елементи: LanguageSwitcher (десктоп) + Кнопка AI (десктоп) + ThemeToggle */}
         <div className="flex items-center justify-self-end gap-2.5 shrink-0">
-          <LanguageSwitcher className="hidden lg:inline-flex" />
+          <div className="hidden lg:flex">
+            <LanguageSwitcher />
+          </div>
 
           <button
             onClick={() => openAssistant()}
