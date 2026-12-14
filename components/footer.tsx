@@ -25,10 +25,10 @@ export function Footer() {
           </p>
         </div>
 
-        {/* Колонки - центровані на десктопі, рівномірно розподілені на мобільних */}
-        <div className="flex flex-col items-center md:items-center">
-          <div className="grid grid-cols-2 gap-x-8 gap-y-6 w-full px-4 md:max-w-none md:grid-cols-4 md:gap-8 md:justify-items-center md:px-0">
-            <div className="text-left pl-8 md:pl-0">
+        {/* Колонки - рівна 2-колонкова сітка на мобільних, 4 колонки на десктопі */}
+        <div className="flex flex-col items-center">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-7 w-full max-w-md md:max-w-none md:grid-cols-4 md:gap-8 md:justify-items-center">
+            <div className="text-left">
               <h3 className="text-white dark:text-gray-200 font-semibold mb-3 text-sm md:text-base">
                 {isRu ? 'Документы (PDF)' : 'Документи (PDF)'}
               </h3>
@@ -60,7 +60,7 @@ export function Footer() {
               </ul>
             </div>
             
-            <div className="text-left pl-8 md:pl-0">
+            <div className="text-left">
               <h3 className="text-white dark:text-gray-200 font-semibold mb-3 text-sm md:text-base">
                 {isRu ? 'Популярные города' : 'Популярні міста'}
               </h3>

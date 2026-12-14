@@ -17,23 +17,23 @@ export const metadata: Metadata = {
 export default function RuBlogPage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 dark:from-gray-950 dark:to-gray-900">
-      <main className="container mx-auto px-4 py-12 max-w-5xl">
-        <div className="mb-10 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-gray-100 mb-4">
+      <main className="container mx-auto px-4 py-8 sm:py-12 max-w-5xl">
+        <div className="mb-8 sm:mb-10 text-center">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-gray-100 mb-3 sm:mb-4">
             База знаний для ФОП Украины 2027
           </h1>
-          <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+          <p className="text-base sm:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
             Актуальные налоговые ставки 2027, календарь дедлайнов, отчетность и пошаговые инструкции для украинских предпринимателей
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
           {BILINGUAL_BLOG_SLUGS.map((slug) => {
             const post = RU_BLOG_ARTICLES[slug];
             return (
               <Card
                 key={slug}
-                className="flex flex-col justify-between border-2 hover:border-blue-500 dark:hover:border-blue-400 transition-all hover:shadow-lg dark:bg-gray-900"
+                className="h-full flex flex-col justify-between border-2 hover:border-blue-500 dark:hover:border-blue-400 transition-all hover:shadow-lg dark:bg-gray-900"
               >
                 <CardHeader>
                   <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 mb-2">

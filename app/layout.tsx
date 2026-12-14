@@ -139,7 +139,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <div className="flex flex-col min-h-screen pb-[68px] lg:pb-0">
+          <div className="flex flex-col min-h-screen pb-[68px] lg:pb-0 overflow-x-clip">
             <Header />
             {children}
             <Footer />

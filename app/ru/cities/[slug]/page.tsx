@@ -161,17 +161,19 @@ export default async function RuCityPage({ params }: RuCityPageProps) {
               Инструменты для ФОП в городе {city.name}
             </h2>
 
-            <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              <div className="bg-card border rounded-lg p-6 hover:shadow-lg transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                    <Calculator className="h-6 w-6 text-primary" />
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
+              <div className="bg-card border rounded-xl p-5 sm:p-6 hover:shadow-lg transition-all flex flex-col justify-between h-full">
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                      <Calculator className="h-6 w-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold">Калькуляторы</h3>
                   </div>
-                  <h3 className="text-xl font-semibold">Калькуляторы</h3>
+                  <p className="text-muted-foreground mb-4">
+                    Расчет налогов ФОП 2027, ЕСВ, зарплаты, пени и отпускных для предпринимателей города {city.name}
+                  </p>
                 </div>
-                <p className="text-muted-foreground mb-4">
-                  Расчет налогов ФОП 2027, ЕСВ, зарплаты, пени и отпускных для предпринимателей города {city.name}
-                </p>
                 <Link href="/ru/calculators">
                   <Button className="w-full">
                     Перейти к калькуляторам
@@ -179,16 +181,18 @@ export default async function RuCityPage({ params }: RuCityPageProps) {
                 </Link>
               </div>
 
-              <div className="bg-card border rounded-lg p-6 hover:shadow-lg transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                    <FileText className="h-6 w-6 text-primary" />
+              <div className="bg-card border rounded-xl p-5 sm:p-6 hover:shadow-lg transition-all flex flex-col justify-between h-full">
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                      <FileText className="h-6 w-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold">Документы</h3>
                   </div>
-                  <h3 className="text-xl font-semibold">Документы</h3>
+                  <p className="text-muted-foreground mb-4">
+                    Создайте договоры, акты и счета-фактуры (PDF) для вашего бизнеса в городе {city.name}
+                  </p>
                 </div>
-                <p className="text-muted-foreground mb-4">
-                  Создайте договоры, акты и счета-фактуры (PDF) для вашего бизнеса в городе {city.name}
-                </p>
                 <Link href="/ru/documents">
                   <Button className="w-full">
                     Создать документ
@@ -196,16 +200,18 @@ export default async function RuCityPage({ params }: RuCityPageProps) {
                 </Link>
               </div>
 
-              <div className="bg-card border rounded-lg p-6 hover:shadow-lg transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                    <BookOpen className="h-6 w-6 text-primary" />
+              <div className="bg-card border rounded-xl p-5 sm:p-6 hover:shadow-lg transition-all flex flex-col justify-between h-full">
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                      <BookOpen className="h-6 w-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold">Блог</h3>
                   </div>
-                  <h3 className="text-xl font-semibold">Блог</h3>
+                  <p className="text-muted-foreground mb-4">
+                    Экспертные статьи о налогах 2027, отчетности и изменениях в законодательстве Украины
+                  </p>
                 </div>
-                <p className="text-muted-foreground mb-4">
-                  Экспертные статьи о налогах 2027, отчетности и изменениях в законодательстве Украины
-                </p>
                 <Link href="/ru/blog">
                   <Button className="w-full">
                     Читать статьи

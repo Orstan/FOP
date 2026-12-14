@@ -157,17 +157,19 @@ export default async function CityPage({ params }: CityPageProps) {
               Інструменти для ФОП у місті {city.name}
             </h2>
             
-            <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              <div className="bg-card border rounded-lg p-6 hover:shadow-lg transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                    <Calculator className="h-6 w-6 text-primary" />
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
+              <div className="bg-card border rounded-xl p-5 sm:p-6 hover:shadow-lg transition-all flex flex-col justify-between h-full">
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                      <Calculator className="h-6 w-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold">Калькулятори</h3>
                   </div>
-                  <h3 className="text-xl font-semibold">Калькулятори</h3>
+                  <p className="text-muted-foreground mb-4">
+                    Розрахунок податків, ЄСВ, пені та відпускних для підприємців {city.name}
+                  </p>
                 </div>
-                <p className="text-muted-foreground mb-4">
-                  Розрахунок податків, ЄСВ, пені та відпускних для підприємців {city.name}
-                </p>
                 <Link href="/calculators">
                   <Button className="w-full">
                     Перейти до калькуляторів
@@ -175,16 +177,18 @@ export default async function CityPage({ params }: CityPageProps) {
                 </Link>
               </div>
 
-              <div className="bg-card border rounded-lg p-6 hover:shadow-lg transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                    <FileText className="h-6 w-6 text-primary" />
+              <div className="bg-card border rounded-xl p-5 sm:p-6 hover:shadow-lg transition-all flex flex-col justify-between h-full">
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                      <FileText className="h-6 w-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold">Документи</h3>
                   </div>
-                  <h3 className="text-xl font-semibold">Документи</h3>
+                  <p className="text-muted-foreground mb-4">
+                    Створіть договори, акти, рахунки для вашого бізнесу в {city.name}
+                  </p>
                 </div>
-                <p className="text-muted-foreground mb-4">
-                  Створіть договори, акти, рахунки для вашого бізнесу в {city.name}
-                </p>
                 <Link href="/documents">
                   <Button className="w-full">
                     Створити документ
@@ -192,16 +196,18 @@ export default async function CityPage({ params }: CityPageProps) {
                 </Link>
               </div>
 
-              <div className="bg-card border rounded-lg p-6 hover:shadow-lg transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                    <BookOpen className="h-6 w-6 text-primary" />
+              <div className="bg-card border rounded-xl p-5 sm:p-6 hover:shadow-lg transition-all flex flex-col justify-between h-full">
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                      <BookOpen className="h-6 w-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold">Блог</h3>
                   </div>
-                  <h3 className="text-xl font-semibold">Блог</h3>
+                  <p className="text-muted-foreground mb-4">
+                    Експертні статті про податки, ведення бізнесу та зміни в законодавстві
+                  </p>
                 </div>
-                <p className="text-muted-foreground mb-4">
-                  Експертні статті про податки, ведення бізнесу та зміни в законодавстві
-                </p>
                 <Link href="/blog">
                   <Button className="w-full">
                     Читати статті

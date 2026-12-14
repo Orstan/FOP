@@ -15,22 +15,22 @@ export function Header() {
 
   return (
     <header className="border-b bg-white/85 dark:bg-gray-950/85 backdrop-blur-md sticky top-0 z-50 transition-colors">
-      <div className="container mx-auto px-4 py-2.5 sm:py-3 flex items-center justify-between relative min-h-[56px]">
-        {/* Перемикач мови зліва на мобільному (симетрично до ThemeToggle справа) */}
-        <div className="lg:hidden z-20 shrink-0">
+      <div className="container mx-auto px-3 sm:px-4 py-2 sm:py-3 grid grid-cols-[1fr_auto_1fr] lg:flex items-center lg:justify-between gap-2 min-h-[56px]">
+        {/* Перемикач мови зліва на мобільному (у 1-й колонці сітки — фізично не може перекритися з логотипом) */}
+        <div className="lg:hidden justify-self-start shrink-0">
           <LanguageSwitcher />
         </div>
 
-        {/* Логотип: по центру на мобільному (absolute 50%), зліва на десктопі */}
-        <div className="absolute left-1/2 -translate-x-1/2 lg:static lg:translate-x-0 z-10">
+        {/* Логотип: рівно по центру на мобільному, зліва на десктопі */}
+        <div className="justify-self-center lg:justify-self-start min-w-0">
           <Link
             href={isRu ? "/ru" : "/"}
-            className="flex items-center gap-2 hover:opacity-85 transition-opacity py-0.5"
+            className="flex items-center gap-1.5 sm:gap-2 hover:opacity-85 transition-opacity py-0.5 min-w-0"
           >
-            <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center shadow-xs text-white shrink-0">
-              <Sparkles className="h-4 w-4 text-amber-300" />
+            <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center shadow-xs text-white shrink-0">
+              <Sparkles className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-amber-300" />
             </div>
-            <span className="text-base sm:text-xl font-bold text-gray-900 dark:text-gray-100 whitespace-nowrap tracking-tight">
+            <span className="text-[15px] sm:text-xl font-bold text-gray-900 dark:text-gray-100 whitespace-nowrap tracking-tight">
               {isRu ? "ФОП Помощник" : "ФОП Помічник"}
             </span>
           </Link>
@@ -77,7 +77,7 @@ export function Header() {
         </nav>
 
         {/* Праві елементи: LanguageSwitcher (десктоп) + Кнопка AI (десктоп) + ThemeToggle */}
-        <div className="flex items-center gap-2.5 shrink-0 ml-auto lg:ml-0 z-20">
+        <div className="flex items-center justify-self-end gap-2.5 shrink-0">
           <LanguageSwitcher className="hidden lg:inline-flex" />
 
           <button

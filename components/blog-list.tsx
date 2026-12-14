@@ -54,7 +54,7 @@ export function BlogList({ articles }: { articles: Article[] }) {
 
   return (
     <>
-      <div className="space-y-10">
+      <div className="space-y-4 sm:space-y-6">
         {currentArticles.map((article, index) => (
           <Card 
             key={startIndex + index} 
@@ -62,8 +62,8 @@ export function BlogList({ articles }: { articles: Article[] }) {
           >
             <CardHeader>
               <div className="flex items-start justify-between gap-4">
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-2">
+                <div className="flex-1 min-w-0">
+                  <div className="flex flex-wrap items-center gap-2 mb-2">
                     <span className="text-xs bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full font-medium">
                       {article.category}
                     </span>
@@ -73,7 +73,7 @@ export function BlogList({ articles }: { articles: Article[] }) {
                       </span>
                     )}
                   </div>
-                  <CardTitle className="text-xl mb-2">
+                  <CardTitle className="text-lg sm:text-xl mb-2">
                     {article.available ? (
                       <Link href={`/blog/${article.slug}`} className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
                         {article.title}
@@ -82,13 +82,13 @@ export function BlogList({ articles }: { articles: Article[] }) {
                       article.title
                     )}
                   </CardTitle>
-                  <CardDescription className="text-base">{article.description}</CardDescription>
+                  <CardDescription className="text-sm sm:text-base">{article.description}</CardDescription>
                 </div>
-                <BookOpen className="h-12 w-12 text-blue-600 dark:text-blue-400 flex-shrink-0 opacity-20" />
+                <BookOpen className="hidden sm:block h-12 w-12 text-blue-600 dark:text-blue-400 flex-shrink-0 opacity-20" />
               </div>
             </CardHeader>
             <CardContent>
-              <div className="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
                 <div className="flex items-center gap-1">
                   <Calendar className="h-4 w-4" />
                   <span>{new Date(article.date).toLocaleDateString('uk-UA', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
@@ -105,7 +105,7 @@ export function BlogList({ articles }: { articles: Article[] }) {
 
       {/* Пагінація */}
       {totalPages > 1 && (
-        <div className="flex items-center justify-center gap-2 mt-10">
+        <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mt-8 sm:mt-10">
           <Button
             variant="outline"
             size="sm"

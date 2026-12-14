@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import { FileText, Calculator, BookOpen, ArrowRight, Download, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ThemeToggle } from "@/components/theme-toggle";
 import { OrganizationStructuredData, WebApplicationStructuredData, WebSiteStructuredData } from "@/components/structured-data";
 import { DonationWidget } from "@/components/donation-widget";
 import { AIHeroButton, AICardButton } from "@/components/ai/ai-hero-button";
@@ -49,17 +48,17 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="py-16 px-4 bg-white dark:bg-gray-950">
+        <section className="py-10 sm:py-16 px-4 bg-white dark:bg-gray-950">
           <div className="container mx-auto max-w-6xl">
-            <h2 className="text-3xl font-bold text-center mb-12 dark:text-gray-100">Інструменти для вашого бізнесу</h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-center mb-8 sm:mb-12 dark:text-gray-100">Інструменти для вашого бізнесу</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
               {/* Картка 1: AI-Помічник */}
-              <Card className="border-2 border-indigo-500/50 hover:border-indigo-600 dark:border-indigo-500/40 dark:hover:border-indigo-400 transition-all hover:shadow-xl dark:bg-gray-900 flex flex-col justify-between relative overflow-hidden group">
+              <Card className="h-full border-2 border-indigo-500/50 hover:border-indigo-600 dark:border-indigo-500/40 dark:hover:border-indigo-400 transition-all hover:shadow-xl dark:bg-gray-900 flex flex-col justify-between relative overflow-hidden group">
                 <div className="absolute top-0 right-0 bg-gradient-to-l from-indigo-600 to-purple-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl shadow-xs">
-                  AI 2026
+                  AI 2027
                 </div>
                 <CardHeader>
-                  <div className="w-12 h-12 bg-gradient-to-tr from-indigo-500/20 to-purple-500/20 dark:bg-indigo-900/40 rounded-xl flex items-center justify-center mb-4 text-indigo-600 dark:text-indigo-400 group-hover:scale-110 transition-transform">
+                  <div className="w-12 h-12 bg-gradient-to-tr from-indigo-500/20 to-purple-500/20 dark:bg-indigo-900/40 rounded-xl flex items-center justify-center mb-3 text-indigo-600 dark:text-indigo-400 group-hover:scale-110 transition-transform">
                     <Sparkles className="h-6 w-6 text-indigo-600 dark:text-indigo-400 animate-pulse" />
                   </div>
                   <CardTitle>AI-Помічник ФОП</CardTitle>
@@ -67,7 +66,7 @@ export default function Home() {
                 </CardHeader>
                 <CardContent className="flex flex-col flex-1 justify-between">
                   <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400 mb-6">
-                    <li>• Ставки податків та ЄСВ 2026</li>
+                    <li>• Ставки податків та ЄСВ 2027</li>
                     <li>• РРО, ПРРО та ліміти доходу</li>
                     <li>• Відкриття та закриття в Дії</li>
                     <li>• ЗЕД, валюта та інвойси для IT</li>
@@ -78,9 +77,9 @@ export default function Home() {
               </Card>
 
               {/* Картка 2: Конструктор документів */}
-              <Card className="border-2 hover:border-blue-600 dark:hover:border-blue-400 transition-all hover:shadow-lg dark:bg-gray-900 flex flex-col justify-between">
+              <Card className="h-full border-2 hover:border-blue-600 dark:hover:border-blue-400 transition-all hover:shadow-lg dark:bg-gray-900 flex flex-col justify-between">
                 <CardHeader>
-                  <div className="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-xl flex items-center justify-center mb-4">
+                  <div className="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-xl flex items-center justify-center mb-3">
                     <FileText className="h-6 w-6 text-blue-600 dark:text-blue-400" />
                   </div>
                   <CardTitle>Конструктор документів</CardTitle>
@@ -103,9 +102,9 @@ export default function Home() {
               </Card>
 
               {/* Картка 3: Розумні калькулятори */}
-              <Card className="border-2 hover:border-green-600 dark:hover:border-green-400 transition-all hover:shadow-lg dark:bg-gray-900 flex flex-col justify-between">
+              <Card className="h-full border-2 hover:border-green-600 dark:hover:border-green-400 transition-all hover:shadow-lg dark:bg-gray-900 flex flex-col justify-between">
                 <CardHeader>
-                  <div className="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-xl flex items-center justify-center mb-4">
+                  <div className="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-xl flex items-center justify-center mb-3">
                     <Calculator className="h-6 w-6 text-green-600 dark:text-green-400" />
                   </div>
                   <CardTitle>Розумні калькулятори</CardTitle>
@@ -128,9 +127,9 @@ export default function Home() {
               </Card>
 
               {/* Картка 4: База знань */}
-              <Card className="border-2 hover:border-purple-600 dark:hover:border-purple-400 transition-all hover:shadow-lg dark:bg-gray-900 flex flex-col justify-between">
+              <Card className="h-full border-2 hover:border-purple-600 dark:hover:border-purple-400 transition-all hover:shadow-lg dark:bg-gray-900 flex flex-col justify-between">
                 <CardHeader>
-                  <div className="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-xl flex items-center justify-center mb-4">
+                  <div className="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-xl flex items-center justify-center mb-3">
                     <BookOpen className="h-6 w-6 text-purple-600 dark:text-purple-400" />
                   </div>
                   <CardTitle>База знань</CardTitle>
@@ -155,17 +154,17 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="py-16 px-4">
+        <section className="py-10 sm:py-16 px-4">
           <div className="container mx-auto max-w-4xl">
             <DonationWidget />
           </div>
         </section>
 
-        <section className="py-16 px-4 bg-gradient-to-r from-blue-600 to-blue-700 dark:from-blue-700 dark:to-blue-800 text-white">
+        <section className="py-12 sm:py-16 px-4 bg-gradient-to-r from-blue-600 to-blue-700 dark:from-blue-700 dark:to-blue-800 text-white">
           <div className="container mx-auto max-w-4xl text-center">
-            <h2 className="text-3xl font-bold mb-4">Чому обирають ФОП Помічник?</h2>
-            <p className="text-xl mb-8 text-blue-100 dark:text-blue-200">Простота, швидкість і надійність для вашого бізнесу</p>
-            <div className="grid md:grid-cols-3 gap-8 text-left">
+            <h2 className="text-2xl sm:text-3xl font-bold mb-3 sm:mb-4">Чому обирають ФОП Помічник?</h2>
+            <p className="text-base sm:text-xl mb-8 text-blue-100 dark:text-blue-200">Простота, швидкість і надійність для вашого бізнесу</p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center">
               <div>
                 <div className="text-4xl font-bold mb-2">100%</div>
                 <div className="text-blue-100">Безкоштовно назавжди</div>

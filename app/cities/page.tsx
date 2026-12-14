@@ -108,12 +108,12 @@ export default function CitiesPage() {
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
                 {sortedCities.map((city) => (
                   <Link
                     key={city.slug}
                     href={`/cities/${city.slug}`}
-                    className="group block bg-card border rounded-lg p-4 hover:shadow-lg hover:border-primary/50 transition-all"
+                    className="group flex flex-col justify-between h-full bg-card border rounded-xl p-4 hover:shadow-lg hover:border-primary/50 transition-all"
                   >
                     <div className="flex items-start justify-between mb-2">
                       <h3 className="font-semibold text-lg group-hover:text-primary transition-colors">

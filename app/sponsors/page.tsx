@@ -35,22 +35,22 @@ export default function SponsorsPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 dark:from-gray-950 dark:to-gray-900">
-      <main className="container mx-auto px-4 py-12 max-w-4xl">
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full mb-4">
-            <Heart className="h-8 w-8 text-white" />
+      <main className="container mx-auto px-4 py-8 sm:py-12 max-w-4xl">
+        <div className="text-center mb-8 sm:mb-12">
+          <div className="inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full mb-4">
+            <Heart className="h-7 w-7 sm:h-8 sm:w-8 text-white" />
           </div>
-          <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100 mb-4">
+          <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-gray-100 mb-3 sm:mb-4">
             Дошка пошани
           </h1>
-          <p className="text-xl text-gray-600 dark:text-gray-300">
-            Дякуємо меценатам, які підтримують розвиток проекту ❤️
+          <p className="text-base sm:text-xl text-gray-600 dark:text-gray-300">
+            Дякуємо меценатам, які підтримують розвиток проєкту ❤️
           </p>
         </div>
 
         {/* Категорії донатерів */}
-        <div className="grid md:grid-cols-2 gap-6 mb-8">
-          <Card className="dark:bg-gray-900 border-2 border-purple-200 dark:border-purple-800">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-8">
+          <Card className="h-full dark:bg-gray-900 border-2 border-purple-200 dark:border-purple-800">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-purple-600 dark:text-purple-400">
                 <Star className="h-5 w-5 fill-current" />
@@ -76,7 +76,7 @@ export default function SponsorsPage() {
             </CardContent>
           </Card>
 
-          <Card className="dark:bg-gray-900 border-2 border-yellow-200 dark:border-yellow-800">
+          <Card className="h-full dark:bg-gray-900 border-2 border-yellow-200 dark:border-yellow-800">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-yellow-600 dark:text-yellow-400">
                 <Trophy className="h-5 w-5 fill-current" />
@@ -96,7 +96,7 @@ export default function SponsorsPage() {
             </CardContent>
           </Card>
 
-          <Card className="dark:bg-gray-900 border-2 border-gray-200 dark:border-gray-700">
+          <Card className="h-full dark:bg-gray-900 border-2 border-gray-200 dark:border-gray-700">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
                 <Star className="h-5 w-5 fill-current" />
@@ -116,7 +116,7 @@ export default function SponsorsPage() {
             </CardContent>
           </Card>
 
-          <Card className="dark:bg-gray-900 border-2 border-orange-200 dark:border-orange-800">
+          <Card className="h-full dark:bg-gray-900 border-2 border-orange-200 dark:border-orange-800">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-orange-600 dark:text-orange-400">
                 <Heart className="h-5 w-5 fill-current" />
