@@ -18,6 +18,15 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = [
     {
+      title: "Як ФОП офіційно найняти працівника у 2027 році: податки та зарплата",
+      description: "наймані працівники ФОП 2027 - детальний гайд для підприємців",
+      slug: "yak-fop-ofitsiyno-naynyaty-pratsivnyka-u-2027-rotsi-podatky-",
+      date: "2026-12-15",
+      readTime: "2 хв",
+      category: "Кадри",
+      available: true,
+    },
+    {
       title: "Як відкрити ФОП у 2027 році через Дію: покрокова інструкція",
       description: "відкрити ФОП 2027 - детальний гайд для підприємців",
       slug: "yak-vidkryty-fop-u-2027-rotsi-cherez-diyu-pokrokova-instrukt",

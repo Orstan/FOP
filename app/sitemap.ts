@@ -89,6 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
 
   const blogPosts = [
+    'yak-fop-ofitsiyno-naynyaty-pratsivnyka-u-2027-rotsi-podatky-',
     'yak-vidkryty-fop-u-2027-rotsi-cherez-diyu-pokrokova-instrukt',
     'fop-taxes-2027',
     'fop-tax-calendar-2027',
