@@ -18,6 +18,15 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const articles = [
     {
+      title: "Гранти для ФОП та бізнесу у 2027 році: програма Власна справа",
+      description: "гранти для ФОП 2027 - детальний гайд для підприємців",
+      slug: "hranty-dlya-fop-ta-biznesu-u-2027-rotsi-prohrama-vlasna-spra",
+      date: "2026-12-17",
+      readTime: "3 хв",
+      category: "Фінанси",
+      available: true,
+    },
+    {
       title: "Як ФОП офіційно найняти працівника у 2027 році: податки та зарплата",
       description: "наймані працівники ФОП 2027 - детальний гайд для підприємців",
       slug: "yak-fop-ofitsiyno-naynyaty-pratsivnyka-u-2027-rotsi-podatky-",

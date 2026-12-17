@@ -89,6 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
 
   const blogPosts = [
+    'hranty-dlya-fop-ta-biznesu-u-2027-rotsi-prohrama-vlasna-spra',
     'yak-fop-ofitsiyno-naynyaty-pratsivnyka-u-2027-rotsi-podatky-',
     'yak-vidkryty-fop-u-2027-rotsi-cherez-diyu-pokrokova-instrukt',
     'fop-taxes-2027',
